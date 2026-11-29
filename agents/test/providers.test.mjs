@@ -101,6 +101,37 @@ assert.equal(noUsage.state.estimated, true)
 const tiny2 = newBudget(0.05)
 await assert.rejects(() => llmForRole('scout', { budget: tiny2 }).research({ system: 'S', user: 'U' }), BudgetExceeded)
 
+// --- Groq: topic discovery only. Own key and endpoint, browser_search tool, no `include`, default model from models.json
+{
+  const { llmForDiscovery } = await import('../lib/llm.mjs')
+  const { withFallback } = await import('../fill.mjs')
+  delete process.env.DISCOVER_PROVIDER; delete process.env.DISCOVER_MODEL
+  assert.equal(llmForDiscovery({ budget: newBudget(5) }), null, 'no Groq key: the page writer does discovery, as before')
+  Object.assign(process.env, { GROQ_API_KEY: 'k-groq', GROQ_BASE_URL: base })
+  const g = llmForDiscovery({ budget: newBudget(5) })
+  assert.equal(g.provider, 'groq'); assert.equal(g.model, 'openai/gpt-oss-120b')
+  await g.research({ system: 'S', user: 'U', label: 'discover' })
+  const q = requests.at(-1)
+  assert.equal(q.auth, 'Bearer k-groq'); assert.equal(q.body.model, 'openai/gpt-oss-120b')
+  assert.deepEqual(q.body.tools, [{ type: 'browser_search' }]); assert.equal(q.body.include, undefined)
+  assert.equal(llmForDiscovery({ mock: true }), null, 'mock runs never call Groq')
+  process.env.DISCOVER_PROVIDER = 'same'; assert.equal(llmForDiscovery(), null, '"same" switches Groq off')
+  process.env.DISCOVER_PROVIDER = 'groq'; process.env.DISCOVER_MODEL = 'openai/gpt-oss-20b'; assert.equal(llmForDiscovery().model, 'openai/gpt-oss-20b')
+  process.env.DISCOVER_PROVIDER = 'gemini'; assert.throws(() => llmForDiscovery(), /Unknown discovery provider/)
+  delete process.env.DISCOVER_PROVIDER; delete process.env.DISCOVER_MODEL
+  process.env.AGENT_PROVIDER = 'groq'
+  assert.throws(() => llmForRole('enricher', { budget: newBudget(5) }), /Unknown provider "groq"/, 'Groq can never be picked to write pages')
+  delete process.env.AGENT_PROVIDER
+  delete process.env.GROQ_API_KEY; delete process.env.GROQ_BASE_URL
+
+  // Fallback: if Groq fails, the page writer finds topics instead; the run notes it
+  const notes = [], bad = { provider: 'groq' }, good = { provider: 'openai' }
+  const out = await withFallback([bad, good], async p => { if (p === bad) throw new Error('503 from Groq'); return 'ok' }, l => notes.push(l))
+  assert.equal(out, 'ok'); assert.match(notes[0], /groq failed .*503 from Groq.*trying openai/)
+  await assert.rejects(() => withFallback([good], async () => { throw new Error('last one') }, () => {}), /last one/)
+  await assert.rejects(() => withFallback([bad, good], async () => { throw new BudgetExceeded('cap') }, () => {}), BudgetExceeded, 'the spend cap is never retried')
+}
+
 srv.close()
 console.log('✔ provider adapters passed')
 
