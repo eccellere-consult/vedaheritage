@@ -12,7 +12,7 @@ on:
       provider:
         description: 'AI provider (saved = use the default saved in the admin page)'
         type: choice
-        options: [saved, auto, xai, openai, anthropic]
+        options: [saved, auto, xai, openai, anthropic, groq]
         default: saved
       budget:
         description: 'Hard spend cap in USD for this run'
@@ -49,6 +49,11 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+          GROQ_SEARCH_TOOL: ${{ vars.GROQ_SEARCH_TOOL }}
+          GROQ_PRICE_IN_PER_M: ${{ vars.GROQ_PRICE_IN_PER_M }}
+          GROQ_PRICE_OUT_PER_M: ${{ vars.GROQ_PRICE_OUT_PER_M }}
           AGENT_PROVIDER: ${{ (inputs.provider != '' && inputs.provider != 'saved') && inputs.provider || vars.AGENT_PROVIDER }}
           AGENT_MODEL: ${{ vars.AGENT_MODEL }}
           SCOUT_PROVIDER: ${{ vars.SCOUT_PROVIDER }}

@@ -1,8 +1,10 @@
-// Adapter for OpenAI and xAI (Grok), both via the OpenAI SDK and the Responses API.
+// Adapter for OpenAI, xAI (Grok) and Groq, all via the OpenAI SDK and the Responses API.
 // Same interface as the Anthropic adapter in llm.mjs: research() and extract().
 //
 //   provider "openai"  -> https://api.openai.com/v1      key: OPENAI_API_KEY
 //   provider "xai"     -> https://api.x.ai/v1            key: XAI_API_KEY
+//   provider "groq"    -> https://api.groq.com/openai/v1 key: GROQ_API_KEY (opt-in; GROQ_MODEL required;
+//                         GROQ_SEARCH_TOOL names the web-search tool type, default "web_search")
 //   AGENT_BASE_URL overrides the endpoint (any OpenAI-compatible server that supports
 //   the Responses API, web search and JSON-schema output).
 //
@@ -18,12 +20,14 @@ import { reportAI } from './aiops.mjs'
 const FALLBACK_PRICE = { in: 5, out: 15 }
 
 export function createOpenAICompat({ provider, model, budget, state }) {
-  const isXai = provider === 'xai'
-  const apiKey = isXai ? process.env.XAI_API_KEY : process.env.OPENAI_API_KEY
-  if (!apiKey) throw new Error(`${isXai ? 'XAI_API_KEY' : 'OPENAI_API_KEY'} is not set (provider "${provider}")`)
+  const isXai = provider === 'xai', isGroq = provider === 'groq'
+  const keyName = isGroq ? 'GROQ_API_KEY' : isXai ? 'XAI_API_KEY' : 'OPENAI_API_KEY'
+  const apiKey = process.env[keyName]
+  if (!apiKey) throw new Error(`${keyName} is not set (provider "${provider}")`)
   if (!model) throw new Error(`No model set for provider "${provider}". Set ${provider.toUpperCase()}_MODEL (or the per-role *_MODEL variable). Check the provider's current model list; names change.`)
 
-  const baseURL = process.env.AGENT_BASE_URL || (isXai ? 'https://api.x.ai/v1' : undefined)
+  const baseURL = process.env.AGENT_BASE_URL || (isGroq ? 'https://api.groq.com/openai/v1' : isXai ? 'https://api.x.ai/v1' : undefined)
+  const searchTool = (isGroq && process.env.GROQ_SEARCH_TOOL) || 'web_search'
   const client = new OpenAI({ apiKey, baseURL, timeout: 15 * 60 * 1000 })
   const P = provider.toUpperCase()
   const price = {
@@ -82,8 +86,8 @@ export function createOpenAICompat({ provider, model, budget, state }) {
     const startedAt = Date.now()
     const res = await call(label, startedAt, () => client.responses.create({
       model, instructions: system, input: user, max_output_tokens: 32000,
-      tools: [{ type: 'web_search' }],
-      ...(isXai ? {} : { include: ['web_search_call.action.sources'] }),
+      tools: [{ type: searchTool }],
+      ...(isXai || isGroq ? {} : { include: ['web_search_call.action.sources'] }),
       ...reasoning,
     }))
     meter(res.usage, { research: true, inChars: system.length + user.length, outChars: textOf(res).length, label, startedAt })

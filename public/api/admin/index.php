@@ -490,7 +490,7 @@ try {
             $send = ['minutes' => $min, 'max' => $max, 'budget' => $bud, 'provider' => $pv]; $file = 'sprint.yml';
         } elseif ($w === 'events') {
             $pv = (string)($inp['provider'] ?? 'saved');
-            if (!in_array($pv, ['saved', 'auto', 'xai', 'openai', 'anthropic'], true)) json_out(400, ['error' => 'Bad provider.']);
+            if (!in_array($pv, ['saved', 'auto', 'xai', 'openai', 'anthropic', 'groq'], true)) json_out(400, ['error' => 'Bad provider.']);
             $send = ['provider' => $pv]; $file = 'events.yml';
         } elseif ($w === 'link-check') { $file = 'link-check.yml'; }
         else json_out(400, ['error' => 'Unknown workflow.']);

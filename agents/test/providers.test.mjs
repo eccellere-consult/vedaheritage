@@ -56,6 +56,20 @@ assert.equal(requests.at(-1).auth, 'Bearer k-xai')
 assert.equal(requests.at(-1).body.include, undefined)
 assert.equal(requests.at(-1).body.model, 'grok-test')
 
+// --- Groq: opt-in, own key and endpoint, needs an explicit model, configurable search tool, never auto-picked
+Object.assign(process.env, { GROQ_API_KEY: 'k-groq' })
+process.env.SCOUT_PROVIDER = 'groq'; delete process.env.SCOUT_MODEL; delete process.env.GROQ_MODEL
+assert.throws(() => llmForRole('scout', { budget: newBudget(5) }), /No model set for provider "groq"/, 'groq has no default model: it must be named')
+process.env.GROQ_MODEL = 'groq-test'
+const gq = llmForRole('scout', { budget: newBudget(5) })
+const gr = await gq.research({ system: 'S', user: 'U' })
+assert.equal(gq.provider, 'groq'); assert.equal(requests.at(-1).auth, 'Bearer k-groq'); assert.equal(requests.at(-1).body.model, 'groq-test')
+assert.deepEqual(requests.at(-1).body.tools, [{ type: 'web_search' }]); assert.equal(requests.at(-1).body.include, undefined)
+assert.equal(gr.urls.size, 2, 'only reported sources count')
+process.env.GROQ_SEARCH_TOOL = 'browser_search'; await llmForRole('scout', { budget: newBudget(5) }).research({ system: 'S', user: 'U' })
+assert.deepEqual(requests.at(-1).body.tools, [{ type: 'browser_search' }], 'the search tool name is a setting')
+for (const v of ['SCOUT_PROVIDER', 'GROQ_MODEL', 'GROQ_SEARCH_TOOL']) delete process.env[v]
+
 // --- Auto-detect: cheapest provider that has a key (xai > openai > anthropic); Verifier prefers a different vendor
 for (const v of ['SCOUT_PROVIDER', 'SCOUT_MODEL', 'ENRICHER_PROVIDER', 'ENRICHER_MODEL', 'VERIFIER_PROVIDER', 'VERIFIER_MODEL', 'AGENT_PROVIDER', 'AGENT_MODEL']) delete process.env[v]
 process.env.ANTHROPIC_API_KEY = 'k-anth'

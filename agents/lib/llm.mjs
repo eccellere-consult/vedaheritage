@@ -20,10 +20,11 @@ const ROLES = ['scout', 'enricher', 'verifier']
 
 // Provider auto-detection: the first provider in agents/models.json "preference" (cheapest first)
 // whose API key is set. Adding just one key is therefore enough.
-const KEY_ENV = { xai: 'XAI_API_KEY', openai: 'OPENAI_API_KEY', anthropic: 'ANTHROPIC_API_KEY' }
+const KEY_ENV = { xai: 'XAI_API_KEY', openai: 'OPENAI_API_KEY', anthropic: 'ANTHROPIC_API_KEY', groq: 'GROQ_API_KEY' }
 const DEFAULTS = JSON.parse(fs.readFileSync(new URL('../models.json', import.meta.url), 'utf8'))
 
-export const PROVIDERS = ['xai', 'openai', 'anthropic']
+// groq is opt-in: it is not in models.json "preference", so auto never picks it, and it has no default model.
+export const PROVIDERS = ['xai', 'openai', 'anthropic', 'groq']
 
 // "auto", "saved" and empty all mean "no explicit choice here".
 const norm = v => { const x = String(v || '').trim().toLowerCase(); return x && x !== 'auto' && x !== 'saved' ? x : '' }
@@ -60,10 +61,10 @@ export function llmForRole(role, { mock = false, budget = newBudget() } = {}) {
   if (mock) return createLLM({ mock: true })
   const R = role.toUpperCase()
   const provider = resolveProvider(role)
-  if (!PROVIDERS.includes(provider)) throw new Error(`Unknown provider "${provider}" (use xai, openai, anthropic or auto)`)
+  if (!PROVIDERS.includes(provider)) throw new Error(`Unknown provider "${provider}" (use xai, openai, anthropic, groq or auto)`)
   if (!process.env[KEY_ENV[provider]]) throw new Error(`${provider} is selected for the ${role} but ${KEY_ENV[provider]} is not set. Add it as a GitHub secret, or choose another provider.`)
   const agentModel = provider === norm(process.env.AGENT_PROVIDER) ? process.env.AGENT_MODEL : undefined
-  const model = process.env[`${R}_MODEL`] || agentModel || DEFAULTS.models[provider]
+  const model = process.env[`${R}_MODEL`] || agentModel || (provider === 'groq' ? process.env.GROQ_MODEL : '') || DEFAULTS.models[provider]
   return createLLM({ mock, provider, model, budget })
 }
 
@@ -71,7 +72,7 @@ export function createLLM({ mock = false, provider = 'anthropic', model, budget 
   const state = { usd: 0, inputTokens: 0, outputTokens: 0, calls: 0 }
   const consulted = new Set()
   if (mock) return createMock(state, consulted)
-  if (!['anthropic', 'openai', 'xai'].includes(provider)) throw new Error(`Unknown provider "${provider}" (use anthropic, openai or xai)`)
+  if (!['anthropic', 'openai', 'xai', 'groq'].includes(provider)) throw new Error(`Unknown provider "${provider}" (use anthropic, openai, xai or groq)`)
   if (provider === 'anthropic' && model && !/^claude/.test(model)) throw new Error(`Model "${model}" is not a Claude model but provider is anthropic. Set ${'<ROLE>'}_PROVIDER.`)
   if (provider !== 'anthropic' && /^claude/.test(model || '')) throw new Error(`Model "${model}" is a Claude model but provider is ${provider}.`)
   if (provider !== 'anthropic') return createOpenAICompat({ provider, model, budget, state })
