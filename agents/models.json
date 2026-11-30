@@ -4,6 +4,8 @@
   "models": {
     "xai": "grok-4-fast",
     "openai": "gpt-5-mini",
-    "anthropic": "claude-opus-5-5"
-  }
+    "anthropic": "claude-opus-5-5",
+    "groq": "openai/gpt-oss-120b"
+  },
+  "_groqNote": "Groq is used only for topic discovery (finding which topics to write next), never for writing pages: its web search returns no source links. It switches on when GROQ_API_KEY is set; agents/settings.json discoverProvider \"same\" switches it off."
 }

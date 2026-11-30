@@ -1,6 +1,7 @@
 {
     "provider": "openai",
     "verifierProvider": "xai",
+    "discoverProvider": "auto",
     "updated": "2026-11-09",
     "autoPublish": true,
     "autoPublishExclude": [
