@@ -1,6 +1,28 @@
 {
-  "updated": "2026-11-21",
+  "updated": "2026-12-05",
   "events": [
+    {
+      "id": "theyyam-season-north-malabar-ritual-theatre-performances-2026-10-15",
+      "name": "Theyyam season (North Malabar ritual‑theatre performances)",
+      "type": "Temple festival",
+      "start": "2026-10-15",
+      "end": "2027-05-31",
+      "place": "Various shrines and kavus in North Malabar (Kannur & Kasaragod)",
+      "district": "Kannur / Kasaragod",
+      "summary": "Seasonal ritual‑theatre performances (Theyyam) across North Malabar shrines — highly visual, possession‑based ceremonies and community rites; dates for individual shrine performances are published locally.",
+      "certainty": "expected",
+      "sources": [
+        {
+          "label": "keralatourism.org",
+          "url": "https://www.keralatourism.org/artforms/theyyam-ritual/1/?utm_source=openai"
+        },
+        {
+          "label": "keralatourism.org",
+          "url": "https://www.keralatourism.org/theyyamcalendar/?source=post_page---------------------------"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
     {
       "id": "theyyam-season-north-malabar-ritual-performances-2026-11-01",
       "name": "Theyyam season (North Malabar ritual performances)",
@@ -72,6 +94,28 @@
       "lastChecked": "2026-11-21"
     },
     {
+      "id": "sabarimala-mandala-pooja-mandala-season-2026-11-17",
+      "name": "Sabarimala — Mandala Pooja (Mandala season)",
+      "type": "Temple festival",
+      "start": "2026-11-17",
+      "end": "2026-12-27",
+      "place": "Sree Dharma Sastha Temple, Sabarimala",
+      "district": "Pathanamthitta",
+      "summary": "The 41‑day Mandala pilgrimage season at Sabarimala, when large numbers of devotees undertake the Ayyappa pilgrimage; note heavy crowds and temple management measures during this period.",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "label": "prd.kerala.gov.in",
+          "url": "https://prd.kerala.gov.in/sites/default/files/inline-files/Kerala%20Calling_November%202026_0.pdf#page=26"
+        },
+        {
+          "label": "newindianexpress.com",
+          "url": "https://www.newindianexpress.com/states/kerala/2026/Nov/16/sabarimala-temple-to-open-for-annual-mandala-pilgrimage-season-2"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
+    {
       "id": "sabarimala-mandala-pooja-season-sabarimala-opening-for-mandala-2026-11-17",
       "name": "Sabarimala — Mandala Pooja season (Sabarimala opening for Mandala)",
       "type": "Temple festival",
@@ -94,136 +138,26 @@
       "lastChecked": "2026-11-14"
     },
     {
-      "id": "guruvayur-ekadasi-sri-krishna-temple-2026-11-21",
-      "name": "Guruvayur Ekadasi (Sri Krishna Temple)",
-      "type": "Temple festival",
-      "start": "2026-11-21",
-      "end": "2026-11-21",
-      "place": "Guruvayur Sri Krishna Temple",
-      "district": "Thrissur",
-      "summary": "Ekadasi observance at Guruvayur Temple — an important temple day when visitors can observe traditional worship and temple activity.",
-      "certainty": "confirmed",
-      "sources": [
-        {
-          "label": "keralatourism.org",
-          "url": "https://www.keralatourism.org/festivalcalendar/"
-        },
-        {
-          "label": "yatrigo.com",
-          "url": "https://www.yatrigo.com/events/guruvayur-ekadasi"
-        }
-      ],
-      "lastChecked": "2026-10-31"
-    },
-    {
-      "id": "guruvayur-ekadasi-vrischikam-ekadasi-2026-11-21",
-      "name": "Guruvayur Ekadasi (Vrischikam Ekadasi)",
-      "type": "Temple festival",
-      "start": "2026-11-21",
-      "end": "2026-11-21",
-      "place": "Guruvayur Sri Krishna Temple",
-      "district": "Thrissur",
-      "summary": "Vrischikam Ekadasi observance at Guruvayur Temple — an important Vaishnava Ekadasi day with special temple rituals and large pilgrim attendance.",
-      "certainty": "confirmed",
-      "sources": [
-        {
-          "label": "drikpanchang.com",
-          "url": "https://www.drikpanchang.com/malayalam/calendar/malayalam-calendar.html?year=2026"
-        },
-        {
-          "label": "guruvayur.info",
-          "url": "https://guruvayur.info/guruvayur-ekadasi-2026/"
-        }
-      ],
-      "lastChecked": "2026-11-21"
-    },
-    {
-      "id": "president-s-trophy-boat-race-ashtamudi-lake-2026-11-21",
-      "name": "President's Trophy Boat Race (Ashtamudi Lake)",
-      "type": "Boat race",
-      "start": "2026-11-21",
-      "end": "2026-11-21",
-      "place": "Ashtamudi Lake",
-      "district": "Kollam",
-      "summary": "President's Trophy boat race (season finale of Champions Boat League) on Ashtamudi Lake—spectacular snake‑boat regatta and a major viewing event for visitors.",
-      "certainty": "confirmed",
-      "sources": [
-        {
-          "label": "keralatourism.org",
-          "url": "https://www.keralatourism.org/kollam/president_trophy_boat_race.php"
-        },
-        {
-          "label": "keralatourism.org",
-          "url": "https://www.keralatourism.org/champions-boat-league/venues/ashtamudi"
-        }
-      ],
-      "lastChecked": "2026-11-14"
-    },
-    {
-      "id": "president-s-trophy-boat-race-ashtamudi-2026-11-21",
-      "name": "President’s Trophy Boat Race (Ashtamudi)",
-      "type": "Boat race",
-      "start": "2026-11-21",
-      "end": "2026-11-21",
-      "place": "Ashtamudi Lake",
-      "district": "Kollam",
-      "summary": "High-profile vallamkali event at Ashtamudi backwaters (President’s Trophy) — popular with visitors and often promoted by Kerala Tourism.",
-      "certainty": "confirmed",
-      "sources": [
-        {
-          "label": "keralatourism.org",
-          "url": "https://www.keralatourism.org/champions-boat-league/match-schedule"
-        },
-        {
-          "label": "thuzhathaalam.com",
-          "url": "https://www.thuzhathaalam.com/en"
-        }
-      ],
-      "lastChecked": "2026-10-31"
-    },
-    {
-      "id": "president-s-trophy-boat-race-champions-boat-league-final-2026-11-21",
-      "name": "President's Trophy Boat Race (Champions Boat League final)",
-      "type": "Boat race",
-      "start": "2026-11-21",
-      "end": "2026-11-21",
-      "place": "Ashtamudi Lake",
-      "district": "Kollam",
-      "summary": "Final day of the Champions Boat League (President's Trophy) at Ashtamudi Lake — a major regatta and spectator event in Kollam.",
-      "certainty": "confirmed",
-      "sources": [
-        {
-          "label": "keralatourism.org",
-          "url": "https://www.keralatourism.org/champions-boat-league"
-        },
-        {
-          "label": "keralatourism.org",
-          "url": "https://www.keralatourism.org/articlesonkerala/cbl-sixth-season-title-to-be-decided-in-final-race-at-kollam-on-saturday-20261120190757-1.pdf"
-        }
-      ],
-      "lastChecked": "2026-11-21"
-    },
-    {
       "id": "international-film-festival-of-kerala-iffk-31st-edition-2026-12-11",
       "name": "International Film Festival of Kerala (IFFK) — 31st edition",
       "type": "Arts & performance",
       "start": "2026-12-11",
       "end": "2026-12-18",
-      "place": "Thiruvananthapuram (city venues)",
+      "place": "City venues, Thiruvananthapuram",
       "district": "Thiruvananthapuram",
-      "summary": "Annual international film festival organised by the Kerala State Chalachitra Academy featuring international and Malayalam films, seminars and masterclasses — a major event for film‑lovers.",
+      "summary": "Kerala State Chalachitra Academy’s annual international film festival with screenings, retrospectives, masterclasses and film-market events — a must for cinephiles visiting Thiruvananthapuram.",
       "certainty": "confirmed",
       "sources": [
         {
-          "label": "vp.eventival.com",
-          "url": "https://vp.eventival.com/idsffk/31iffk"
+          "label": "iffk.in",
+          "url": "https://www.iffk.in/iffk-31/31st_official_selection.pdf#page=2"
         },
         {
           "label": "iffk.in",
-          "url": "https://iffk.in/iffk-31/31st_official_selection.pdf"
+          "url": "https://iffk.in/"
         }
       ],
-      "lastChecked": "2026-11-21"
+      "lastChecked": "2026-12-05"
     },
     {
       "id": "international-film-festival-of-kerala-iffk-thiruvananthapuram-2026-12-11",
@@ -242,6 +176,28 @@
         }
       ],
       "lastChecked": "2026-10-31"
+    },
+    {
+      "id": "cochin-carnival-fort-kochi-new-year-carnival-pappanji-rally-and-year-end-events-2026-12-13",
+      "name": "Cochin Carnival (Fort Kochi New Year carnival — Pappanji, rally and year‑end events)",
+      "type": "Festival",
+      "start": "2026-12-13",
+      "end": "2027-01-01",
+      "place": "Fort Kochi / Kochi",
+      "district": "Ernakulam",
+      "summary": "Fort Kochi’s community year‑end carnival featuring cultural programmes, the Pappanji effigy at midnight on Dec 31 and public rallies — a lively New Year experience in Kochi’s historic Fort area.",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "label": "incredibleindia.gov.in",
+          "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/kerala/cochin-carnival"
+        },
+        {
+          "label": "keralatourism.org",
+          "url": "https://www.keralatourism.org/ktadmin/img/file_upload/ebfortkochi.pdf#page=41"
+        }
+      ],
+      "lastChecked": "2026-12-05"
     },
     {
       "id": "cochin-carnival-fort-kochi-new-year-carnival-2026-12-13",
@@ -350,6 +306,28 @@
       "lastChecked": "2026-11-14"
     },
     {
+      "id": "sabarimala-makaravilakku-makara-jyothi-phase-season-reopening-2026-12-30",
+      "name": "Sabarimala — Makaravilakku / Makara Jyothi phase (season reopening)",
+      "type": "Temple festival",
+      "start": "2026-12-30",
+      "end": "2027-01-20",
+      "place": "Sree Dharma Sastha Temple, Sabarimala",
+      "district": "Pathanamthitta",
+      "summary": "Temple reopens for the Makara (Makaravilakku / Makara Jyothi) phase around New Year, culminating in the Makara observance in January; one of the largest pilgrimage cycles in the region.",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "label": "sabarisastha.org",
+          "url": "https://sabarisastha.org/Calander.pdf#page=1"
+        },
+        {
+          "label": "sabarimala.com",
+          "url": "https://sabarimala.com/makarajyothi.htm"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
+    {
       "id": "kerala-literature-festival-klf-2027-01-21",
       "name": "Kerala Literature Festival (KLF)",
       "type": "Cultural",
@@ -370,6 +348,28 @@
         }
       ],
       "lastChecked": "2026-11-21"
+    },
+    {
+      "id": "kerala-literature-festival-klf-kozhikode-beach-sessions-2027-01-21",
+      "name": "Kerala Literature Festival (KLF) — Kozhikode Beach sessions",
+      "type": "Cultural",
+      "start": "2027-01-21",
+      "end": "2027-01-24",
+      "place": "Kozhikode Beach",
+      "district": "Kozhikode",
+      "summary": "Beachfront panels, author sessions, debates and cultural programmes — a major literary festival that attracts regional and international writers and readers.",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "label": "timeout.com",
+          "url": "https://www.timeout.com/india/news/indias-literature-festivals-to-bookmark-from-november-2026-to-january-2027-110626"
+        },
+        {
+          "label": "festyaar.com",
+          "url": "https://festyaar.com/festival/klf"
+        }
+      ],
+      "lastChecked": "2026-12-05"
     },
     {
       "id": "attukal-pongala-attukal-bhagavathy-temple-2027-02-14",
@@ -438,6 +438,28 @@
       "lastChecked": "2026-11-14"
     },
     {
+      "id": "attukal-pongala-ten-day-attukal-bhagavathy-temple-festival-pongala-main-day-2027-02-14",
+      "name": "Attukal Pongala (ten‑day Attukal Bhagavathy Temple festival; Pongala main day)",
+      "type": "Temple festival",
+      "start": "2027-02-14",
+      "end": "2027-02-23",
+      "place": "Attukal Bhagavathy Temple, Attukal",
+      "district": "Thiruvananthapuram",
+      "summary": "The ten‑day Attukal festival culminating in Pongala — one of the world’s largest gatherings of women devotees who prepare the Pongala offering; a major devotional and social spectacle.",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "label": "keralatourism.org",
+          "url": "https://www.keralatourism.org/ktadmin/img/file_upload/lowres/digital-event-calendar-2026-27-4a87455577.pdf#page=96"
+        },
+        {
+          "label": "onmanorama.com",
+          "url": "https://www.onmanorama.com/travel/travel-news/2026/07/07/attukal-pongala-2027-to-be-held-from-february-14-onwards.amp.html"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
+    {
       "id": "chettikulangara-bharani-chettikulangara-bhagavathy-temple-bharani-festival-main--2027-03-13",
       "name": "Chettikulangara Bharani (Chettikulangara Bhagavathy Temple) — Bharani festival (main observance)",
       "type": "Temple festival",
@@ -458,6 +480,50 @@
         }
       ],
       "lastChecked": "2026-11-21"
+    },
+    {
+      "id": "chettikulangara-bharani-kumbha-bharani-at-chettikulangara-devi-temple-2027-03-13",
+      "name": "Chettikulangara Bharani (Kumbha Bharani at Chettikulangara Devi Temple)",
+      "type": "Temple festival",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "place": "Chettikulangara Bhagavathy Temple",
+      "district": "Alappuzha (Mavelikkara)",
+      "summary": "Kumbha Bharani — a one‑day temple observance known for kettukazhcha processions and intense temple pageantry; of interest to visitors who wish to witness traditional temple arts and rituals.",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "label": "festival-diaries.com",
+          "url": "https://festival-diaries.com/festival/chettikulangara-kumbha-bharani"
+        },
+        {
+          "label": "keralatourism.org",
+          "url": "https://www.keralatourism.org/ktadmin/img/file_upload/lowres/digital-event-calendar-2026-27-0c8f278c72.pdf#page=103"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "id": "vishu-malayalam-new-year-vishukkani-and-vishu-sadya-2027-04-15",
+      "name": "Vishu (Malayalam New Year — Vishukkani & Vishu Sadya)",
+      "type": "Festival",
+      "start": "2027-04-15",
+      "end": "2027-04-15",
+      "place": "Statewide (temples and traditional households)",
+      "district": "Kerala",
+      "summary": "Vishu, the Malayalam New Year, observed with early‑morning Vishukkani, temple observances and the traditional Sadya feast — an important cultural and religious day across Kerala.",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "label": "pyastro.com",
+          "url": "https://pyastro.com/festivals/vishu-2027?hl=en"
+        },
+        {
+          "label": "keralatourism.org",
+          "url": "https://www.keralatourism.org/festivalcalendar/"
+        }
+      ],
+      "lastChecked": "2026-12-05"
     },
     {
       "id": "vishu-malayalam-new-year-2027-04-15",
@@ -489,19 +555,19 @@
       "end": "2027-04-18",
       "place": "Vadakkunnathan Temple / Thekkinkadu Maidan",
       "district": "Thrissur",
-      "summary": "Kerala's grandest temple festival featuring caparisoned elephants, Ilanjithara Melam percussion and the famous Kudamattam (umbrella exchange) spectacle.",
+      "summary": "Kerala’s most famous pooram with ilanjithara melam, caparisoned elephants, kudamattam (parasol‑changing) and grand fireworks — a peak cultural spectacle for visitors in Thrissur.",
       "certainty": "confirmed",
       "sources": [
         {
-          "label": "keralacalendar.in",
-          "url": "https://keralacalendar.in/festivals/thrissur-pooram/?utm_source=openai"
+          "label": "panchangtime.com",
+          "url": "https://panchangtime.com/festivals/thrissur-pooram/yearly/2027?utm_source=openai"
         },
         {
-          "label": "keralatourism.org",
-          "url": "https://www.keralatourism.org/ktadmin/img/file_upload/lowres/digital-event-calendar-2026-27-4a87455577.pdf?utm_source=openai"
+          "label": "festival-diaries.com",
+          "url": "https://festival-diaries.com/festival/thrissur-pooram"
         }
       ],
-      "lastChecked": "2026-11-21"
+      "lastChecked": "2026-12-05"
     },
     {
       "id": "thrissur-pooram-vadakkunnathan-temple-thekkinkadu-maidan-2027-04-17",
@@ -549,10 +615,10 @@
       "type": "Wellness",
       "start": "2027-07-17",
       "end": "2027-08-16",
-      "place": "Statewide (Ayurvedic centres such as Kottakkal, Varkala, Kovalam, Wayanad)",
+      "place": "Statewide (Ayurvedic centres: Kottakkal, Varkala, Kovalam, Wayanad, etc.)",
       "district": "Kerala",
-      "summary": "Karkidakam (the Malayalam monsoon month) is promoted as the prime period for Ayurvedic rejuvenation treatments across Kerala's traditional centres.",
-      "certainty": "expected",
+      "summary": "Traditional monsoon Ayurveda period (Karkidakam) when many centres run specialised panchakarma and rejuvenation programmes — prime time for classical Ayurveda treatments in Kerala.",
+      "certainty": "confirmed",
       "sources": [
         {
           "label": "trip2keralam.com",
@@ -560,10 +626,10 @@
         },
         {
           "label": "keralatourism.org",
-          "url": "https://www.keralatourism.org/ktadmin/img/file_upload/lowres/digital-event-calendar-2026-27-4a87455577.pdf?utm_source=openai"
+          "url": "https://www.keralatourism.org/ktadmin/img/file_upload/lowres/digital-event-calendar-2026-27-4a87455577.pdf#page=37"
         }
       ],
-      "lastChecked": "2026-11-21"
+      "lastChecked": "2026-12-05"
     },
     {
       "id": "nehru-trophy-boat-race-punnamada-lake-alappuzha-usual-rule-second-saturday-of-au-2027-08-14",
@@ -650,6 +716,24 @@
       "lastChecked": "2026-11-14"
     },
     {
+      "id": "nehru-trophy-boat-race-punnamada-lake-expected-date-rule-second-saturday-of-augu-2027-08-14",
+      "name": "Nehru Trophy Boat Race (Punnamada Lake) — expected date rule (second Saturday of August)",
+      "type": "Boat race",
+      "start": "2027-08-14",
+      "end": "2027-08-14",
+      "place": "Punnamada Lake, Alappuzha (Alleppey)",
+      "district": "Alappuzha",
+      "summary": "Kerala’s best‑known snake‑boat race held at Punnamada Lake; a hugely popular spectator event usually scheduled on the second Saturday of August — date confirmed annually by the race committee.",
+      "certainty": "expected",
+      "sources": [
+        {
+          "label": "festivalcodex.com",
+          "url": "https://www.festivalcodex.com/festival/nehru-trophy/?utm_source=openai"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
+    {
       "id": "onam-ten-day-celebrations-thiruvonam-main-day-2027-09-03",
       "name": "Onam (ten‑day celebrations; Thiruvonam main day)",
       "type": "Festival",
@@ -657,19 +741,19 @@
       "end": "2027-09-12",
       "place": "Statewide (major events in Alappuzha, Thrissur, Thiruvananthapuram)",
       "district": "Kerala",
-      "summary": "Onam, Kerala's harvest festival with pookalam flower carpets, grand sadya feasts, boat races and widespread public celebrations—one of the state's biggest festival periods.",
+      "summary": "Kerala’s principal harvest festival with pookkalams, Onasadya, Pulikali, vallamkali and many public cultural events; Thiruvonam is the main day of celebration.",
       "certainty": "confirmed",
       "sources": [
         {
           "label": "kaalpanchang.com",
-          "url": "https://kaalpanchang.com/onam"
+          "url": "https://kaalpanchang.com/onam?utm_source=openai"
         },
         {
-          "label": "nationaldiaries.com",
-          "url": "https://www.nationaldiaries.com/onam-2027-date"
+          "label": "malayalacalendar.com",
+          "url": "https://www.malayalacalendar.com/onam/2027/"
         }
       ],
-      "lastChecked": "2026-11-14"
+      "lastChecked": "2026-12-05"
     },
     {
       "id": "onam-ten-day-festival-thiruvonam-main-day-2027-09-03",
@@ -692,6 +776,28 @@
         }
       ],
       "lastChecked": "2026-11-21"
+    },
+    {
+      "id": "aranmula-uthrattathi-vallamkali-aranmula-boat-race-uthrattathi-observance-2027-09-17",
+      "name": "Aranmula Uthrattathi Vallamkali (Aranmula boat race — Uthrattathi observance)",
+      "type": "Boat race",
+      "start": "2027-09-17",
+      "end": "2027-09-17",
+      "place": "Pamba River, Aranmula (Aranmula Parthasarathy Temple)",
+      "district": "Pathanamthitta",
+      "summary": "Ritual palliyodam (boat) procession and vallamkali held at Aranmula during the Uthrattathi star in Chingam — an ancient, ritualised boat event associated with Onam season.",
+      "certainty": "expected",
+      "sources": [
+        {
+          "label": "indiago.app",
+          "url": "https://indiago.app/en/festivals/onam/kochi/?utm_source=openai"
+        },
+        {
+          "label": "devadarshanam.com",
+          "url": "https://www.devadarshanam.com/temple/aranmula"
+        }
+      ],
+      "lastChecked": "2026-12-05"
     },
     {
       "id": "aranmula-uthrattathi-vallamkali-aranmula-boat-race-2027-09-17",
