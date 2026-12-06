@@ -40,7 +40,13 @@
       ]
     }
   ],
-  "latest": [],
+  "latest": [
+    {
+      "date": "2026-11-26",
+      "text": "Kerala Forest Research Institute (KFRI) published a tender to strengthen campus roads at its Nilambur subcentre that specifically covers the Teak Museum (Tender ref KFRI//ENGG/CWN-02/2283/25-26, Tender ID 2026_KCSTE_891727_1); bids are/opened with a closing date of 10 Dec 2026.",
+      "url": "https://app.atlenza.com/tender/strengthening-campus-road-at-nilambur-bc92a8858d134258ac84b067d10823f2"
+    }
+  ],
   "visitorInfo": {
     "bestTime": "October–March (winter and post‑monsoon months)",
     "howToReach": "By train: Nilambur Road railway station (terminus of the Shoranur–Nilambur line), about 4–6 km from the museum; By air: Calicut (Kozhikode) / Calicut International Airport (CCJ) is the nearest major airport (roughly 50–55 km by road); By road: the museum is on the Nilambur–Gudalur (SH‑28) roadside, about 4 km from Nilambur town. ([incredibleindia.gov.in](https://www.incredibleindia.gov.in/en/kerala/malappuram/neelambur-teak-forest?utm_source=openai))",
@@ -105,7 +111,7 @@
       "url": "https://malappuram.nic.in/en/places-of-interest/"
     }
   ],
-  "updated": "2026-11-09",
+  "updated": "2026-12-06",
   "lastVerified": "2026-11-09",
   "status": "approved",
   "autoPublished": "2026-11-09",

@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "perCategory": 30,
   "perDistrictMin": 2,
-  "pagesTotal": 225,
-  "pagesNeeded": 376,
+  "pagesTotal": 265,
+  "pagesNeeded": 336,
   "categories": {
     "temples": {
       "total": 20,
@@ -138,48 +138,53 @@
       "none": []
     },
     "vedic": {
-      "total": 2,
+      "total": 27,
       "districts": {
-        "Thiruvananthapuram": 0,
-        "Kollam": 0,
-        "Pathanamthitta": 0,
-        "Alappuzha": 0,
-        "Kottayam": 0,
+        "Thiruvananthapuram": 2,
+        "Kollam": 2,
+        "Pathanamthitta": 2,
+        "Alappuzha": 2,
+        "Kottayam": 2,
         "Idukki": 0,
-        "Ernakulam": 0,
-        "Thrissur": 1,
-        "Palakkad": 0,
-        "Malappuram": 0,
-        "Kozhikode": 0,
-        "Wayanad": 0,
-        "Kannur": 0,
-        "Kasaragod": 0
+        "Ernakulam": 2,
+        "Thrissur": 2,
+        "Palakkad": 1,
+        "Malappuram": 1,
+        "Kozhikode": 3,
+        "Wayanad": 1,
+        "Kannur": 4,
+        "Kasaragod": 2
       },
       "statewide": 1,
-      "need": 28,
-      "none": []
+      "need": 3,
+      "none": [
+        "Idukki",
+        "Wayanad"
+      ]
     },
     "healing": {
-      "total": 2,
+      "total": 17,
       "districts": {
-        "Thiruvananthapuram": 0,
-        "Kollam": 0,
-        "Pathanamthitta": 0,
-        "Alappuzha": 0,
-        "Kottayam": 0,
-        "Idukki": 0,
-        "Ernakulam": 0,
-        "Thrissur": 0,
-        "Palakkad": 0,
-        "Malappuram": 0,
-        "Kozhikode": 0,
-        "Wayanad": 0,
-        "Kannur": 0,
-        "Kasaragod": 0
+        "Thiruvananthapuram": 2,
+        "Kollam": 1,
+        "Pathanamthitta": 1,
+        "Alappuzha": 1,
+        "Kottayam": 1,
+        "Idukki": 1,
+        "Ernakulam": 1,
+        "Thrissur": 1,
+        "Palakkad": 1,
+        "Malappuram": 1,
+        "Kozhikode": 1,
+        "Wayanad": 1,
+        "Kannur": 1,
+        "Kasaragod": 1
       },
       "statewide": 2,
-      "need": 28,
-      "none": []
+      "need": 13,
+      "none": [
+        "Kasaragod"
+      ]
     },
     "plants": {
       "total": 2,

@@ -43,18 +43,34 @@
   ],
   "latest": [
     {
+      "date": "2026-11-26",
+      "text": "A local initiative called ‘Unveiling Thalassery’ was publicised on 26 Nov 2026 aiming to reimagine and document the town’s layered heritage, explicitly listing circus traditions among the pillars to be promoted.",
+      "url": "https://desi.net/tellicherry/news/tellicherry-heritage-revival-and-diaspora-cricket-shape-tellicherry-s-story-2026-11-26"
+    },
+    {
+      "date": "2026-11-09",
+      "text": "A curated Thalassery guide updated on 9 Nov 2026 reports that Kerala Tourism’s Thalassery cultural circuit now presents the town’s circus history (naming Keeleri and Chirakkara) as a core heritage theme for walks and storytelling routes.",
+      "url": "https://www.vedaheritage.co.in/discover/heritage/thalassery-circus-legacy-circus-history-and-performances/"
+    },
+    {
       "date": "2026-11-09",
       "text": "Kerala Tourism’s Thalassery cultural circuit lists the town’s circus history as a core heritage theme, and the circuit pages include Keeleri and Chirakkara among stops (useful for storytellers and guided walks).",
       "url": "https://www.keralatourism.org/thalassery/tourist-circuits/culture"
     },
     {
+      "date": "2026-11",
+      "text": "The Thalassery Heritage Tourism project (site updated recently) shows active heritage programming (Thalassery Heritage Run Season 4 marked completed) and promotes heritage routes and guided walks that include circus-history stops.",
+      "url": "https://thalasseryheritagetourism.com/"
+    },
+    {
+      "date": "2026-10-08",
+      "text": "An October 8, 2026 feature reviewing the Kerala Circus Academy at Chirakkuni (near Thalassery) concludes that available reports do not confirm any later reopening or conversion of the academy and its present status remains unresolved.",
+      "url": "https://www.documentarytube.com/blog/what-happened-to-keralas-public-circus-academy-in-thalassery/"
+    },
+    {
       "date": "2025-10-31",
       "text": "A feature in Malayala Manorama (Oct 31, 2025) revisits Thalassery’s circus legacy and recent struggles of circus artists, keeping the local story in public conversation.",
       "url": "https://www.manoramaonline.com/premium/life/2025/10/31/the-struggles-of-modern-indian-circus-artists-and-the-history-of-indian-circus-prm.html"
-    },
-    {
-      "date": "2023-12-29",
-      "text": "New Indian Express reports on local plans to reimagine Thalassery’s heritage (cricket, cake, circus) for tourism and public programming, citing proposals for storytelling and digital outreach."
     }
   ],
   "visitorInfo": {
@@ -109,7 +125,7 @@
       "url": "https://roampedia.com/india/kerala/kannur/muzhappilangad-and-thalassery"
     }
   ],
-  "updated": "2026-11-09",
+  "updated": "2026-12-06",
   "lastVerified": "2026-11-09",
   "status": "approved",
   "autoPublished": "2026-11-09",

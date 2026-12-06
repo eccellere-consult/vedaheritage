@@ -45,9 +45,19 @@
   ],
   "latest": [
     {
+      "date": "2026-11-08",
+      "text": "A local report cited by a news aggregator said Kerala’s first ‘cine tourism’ project near the Kireedam/Kireedam bridge at Vellayani had resumed after a two-year halt, with actor statues installed, lighting/landscaping underway and a rural-themed cafe expected to open as the site readied for visitors.",
+      "url": "https://www.newsminimalist.com/articles/keralas-first-cine-tourism-project-in-vellayani-nears-completion-after-two-year-halt-d2d31c71"
+    },
+    {
       "date": "2026-10-18",
       "text": "A guided bird walk at Vellayani in mid‑October recorded a strong species list (41 species) and demonstrates active local birding interest in the site.",
       "url": "https://owa.ataavi-bird-preprod.ataavi.org/event/bird-walk-at-vellayini-lake-kireedam-palam-trivandrum-kerala-4/"
+    },
+    {
+      "date": "2026-08-26",
+      "text": "Local experts and birdwatchers warned that growing tourism and infrastructure activity around Vellayani–Punchakkari is harming the wetland, and the State Wetland Authority (SWAK) is preparing an integrated management plan while a Ramsar proposal for Vellayani was reported to be progressing to the state/central level.",
+      "url": "https://www.newindianexpress.com/cities/thiruvananthapuram/2026/Aug/26/infrastructure-tourism-push-clips-wings-of-visitors-at-vellayani-punchakkari-in-thiruvananthapuram"
     },
     {
       "date": "2026-08-26",
@@ -55,19 +65,14 @@
       "url": "https://www.newindianexpress.com/amp/story/cities/thiruvananthapuram/2026/Aug/26/infrastructure-tourism-push-clips-wings-of-visitors-at-vellayani-punchakkari-in-thiruvananthapuram"
     },
     {
+      "date": "2026-06-14",
+      "text": "The state government included the long-awaited 186.1 m Vellayani bridge in its 100-day action plan and officials reported construction was around 80% complete, with authorities expecting remaining works (approach roads, land acquisition) to be expedited.",
+      "url": "https://timesofindia.indiatimes.com/city/kochi/govts-100-day-plan-boosts-vellayani-bridge-project/articleshow/131712073.cms"
+    },
+    {
       "date": "2026-06-04",
       "text": "State irrigation dashboard shows Phase‑I work listed for the Vellayani Kayal restoration scheme (project progress entries visible).",
       "url": "https://dashboard.irrigation.kerala.gov.in/view_work_progress_type.php?type_name=T1RIRVI%3D&type_w=Nw%3D%3D"
-    },
-    {
-      "date": "2026-05-03",
-      "text": "Press reports highlight ecological stress and concerns about the lake being pushed to the brink because of pollution, weeds and development pressures.",
-      "url": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/vellayani-lake-pushed-to-the-brink/articleshow/130722662.cms"
-    },
-    {
-      "date": "2026-02-27",
-      "text": "A ₹96.5 crore multi‑phase revival project for Vellayani Lake is reported to be underway, with the first phase in progress.",
-      "url": "https://www.onmanorama.com/news/kerala/2026/02/27/vellayani-lake-revival-project.amp.html"
     }
   ],
   "visitorInfo": {
@@ -127,7 +132,7 @@
       "url": "https://wwfin.awsassets.panda.org/downloads/tbr-2023_final-report_17-jan-2024--1-.pdf"
     }
   ],
-  "updated": "2026-11-09",
+  "updated": "2026-12-06",
   "lastVerified": "2026-11-09",
   "status": "approved",
   "autoPublished": "2026-11-09",

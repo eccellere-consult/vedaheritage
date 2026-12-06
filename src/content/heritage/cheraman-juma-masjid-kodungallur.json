@@ -51,6 +51,20 @@
   ],
   "latest": [
     {
+      "date": "2026-11-02",
+      "text": "Muziris Projects Ltd issued an Expression of Interest (MPL/510/26/EOI) dated 02-11-2026 inviting museum consultancy firms to prepare Detailed Project Reports for museums under the Muziris Heritage Project (regional museum development activity that can affect heritage sites in Kodungallur)."
+    },
+    {
+      "date": "2026-09-18",
+      "text": "The Kerala government announced plans (reported 18‑Sep‑2026) for a ₹190 crore push to develop the Muziris heritage region, explicitly noting that excavations at Kottapuram mound 2, Mathilakam and Cheraman Juma Masjid should be completed as part of the initiative.",
+      "url": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/keralam-plans-190-crore-push-to-turn-muziris-into-global-tourism-destination/articleshow/134341213.cms"
+    },
+    {
+      "date": "2026-08-25",
+      "text": "Video coverage shows the 1501st Nabidinam (Prophet’s birthday) celebration held at Cheraman Juma Masjid, Kodungallur (local media/coverage published 25‑Aug‑2026).",
+      "url": "https://www.youtube.com/watch?v=jnmoryICh1U"
+    },
+    {
       "date": "2026-01-13",
       "text": "New Indian Express reports the Muziris Heritage Project frames Cheraman Juma Masjid and its museum as part of a 'living museum' model where conserved monuments remain active ritual spaces while offering immersive interpretation.",
       "url": "https://www.newindianexpress.com/amp/story/cities/kochi/2026/Jan/13/muziris-heritage-projects-living-museum-offers-an-immersive-experience"
@@ -131,7 +145,7 @@
       "url": "https://www.keralatourism.org/islam-in-kerala/pilgrim-centres/cheraman-masjid"
     }
   ],
-  "updated": "2026-11-09",
+  "updated": "2026-12-06",
   "lastVerified": "2026-11-09",
   "status": "approved",
   "autoPublished": "2026-11-09",

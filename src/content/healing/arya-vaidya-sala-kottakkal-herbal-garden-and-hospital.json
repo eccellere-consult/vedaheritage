@@ -1,0 +1,111 @@
+{
+  "slug": "arya-vaidya-sala-kottakkal-herbal-garden-and-hospital",
+  "category": "healing",
+  "name": "Arya Vaidya Sala, Kottakkal",
+  "district": "Malappuram",
+  "format": "lite",
+  "tagline": "Historic Kottakkal ayurveda hospital, research centre and living herbal garden",
+  "summary": "A century-old ayurvedic hospital and research campus in Kottakkal — home to large herbal estates, the Centre for Medicinal Plants Research and a museum of AVS heritage.",
+  "description": [
+    "Arya Vaidya Sala (AVS), Kottakkal is a historic ayurvedic medical campus founded by Vaidyaratnam P. S. Varier in 1902. It grows from a village clinic into a multi-unit charitable trust with hospitals, pharmacies, research and herbal estates.",
+    "The campus combines clinical services (including the flagship Ayurvedic Hospital & Research Centre and a charitable hospital), a museum of AVS history, and substantial medicinal-plant work through its Centre for Medicinal Plants Research (CMPR). CMPR houses botanical, phytochemistry and tissue-culture facilities and supports pharmacognostic standards and DNA-based authentication.",
+    "AVS maintains large herbal estates across locations and an on-site herbal garden that conserves and displays medicinal species for physicians, students, researchers and visitors. The museum and CMPR make Kottakkal a practical living centre for anyone researching Kerala ayurvedic pharmacopeia.",
+    "The institution balances traditional gurukula-style teaching and classical therapies with modern research, standardised manufacturing and conservation efforts — making it useful for visitors interested in living heritage, plant identification, and evidence-based ayurveda."
+  ],
+  "highlights": [
+    "Founded by Vaidyaratnam P. S. Varier in 1902; globally recognised AVS group.",
+    "Centre for Medicinal Plants Research (CMPR) — labs for phytochemistry, pharmacognosy and biotechnology.",
+    "Herbal Estate: ~220 acres across sites; on-site herbal garden ~8 acres with 1100+ species.",
+    "Museum (V. P. S. Varier Museum) showcasing AVS history and heritage building.",
+    "Clinical hospitals and charitable hospital with long tradition of Panchakarma and classical therapies.",
+    "Government-supported Centre of Excellence project (AYUSH) in cancer research — under progress."
+  ],
+  "sections": [
+    {
+      "heading": "Background",
+      "body": [
+        "Arya Vaidya Sala began as an outpatient clinic and pharmacy established by Vaidyaratnam P. S. Varier in 1902 and grew into a charitable trust after his death. The trust now runs multiple hospitals, branch clinics, manufacturing units and research bodies while publishing Ayurvedic literature.",
+        "In 2002–03 AVS established the Centre for Medicinal Plants Research (CMPR) with support from Sir Dorabji Tata Trust; CMPR is focused on conservation, authentication and scientific validation of medicinal plants and is recognised as a centre of excellence in its field."
+      ]
+    },
+    {
+      "heading": "What to see and do",
+      "body": [
+        "Herbal Garden & Herbal Estate — AVS conserves medicinal biodiversity: an herb demonstration garden (about 8 acres on the main campus) holds over 1,100 species and is curated for identification, reference and learning. The wider AVS estate programme cultivates medicinal plants across roughly 220 acres at multiple sites to supply and conserve raw materials.",
+        "Centre for Medicinal Plants Research — visitors with research interest can note CMPR’s pharmacognosy, phytochemistry and tissue-culture work, published standards and germplasm activities. CMPR documents taxonomic vouchers, develops DNA barcodes and runs extension programmes for growers.",
+        "Museum & heritage campus — the V. P. S. Varier Museum (heritage mansion) displays photographs, traditional tools, museum galleries on Ayurveda education and AVS history; it is tailored to researchers, students and general visitors."
+      ]
+    },
+    {
+      "heading": "Plan your visit",
+      "body": [
+        "How to access the campus — Kottakkal is well connected by road (NH66). The nearest major railhead is Tirur (about 14–16 km) and the nearest airport is Calicut/Kozhikode (Calicut International Airport, Karipur) roughly 25–35 km away; local buses and taxis serve the town.",
+        "Visitor practicals — the AVS museum lists visiting hours (morning and afternoon sessions) and a Sunday holiday; the herbal garden and CMPR are maintained primarily for education and research, and are exhibited for visitors, but guided or research visits may require prior coordination. Confirm access, guided tours or laboratory visits with AVS before travel.",
+        "Research visitors should contact CMPR in advance to enquire about access to herbarium specimens, germplasm information, published standards and any ongoing collaborative work; confirm permissions for photography, specimen handling and sample requests."
+      ]
+    }
+  ],
+  "latest": [
+    {
+      "date": "2025-12-05",
+      "text": "Ministry of AYUSH lists Arya Vaidya Sala, Kottakkal for setting up a Centre of Excellence in Cancer Research under the Ayurswasthya Yojana (project status: under progress)."
+    }
+  ],
+  "visitorInfo": {
+    "bestTime": "October to February (cooler, drier months make site visits and travel easier)",
+    "howToReach": "Kottakkal lies on NH66 in Malappuram district. Nearest airport: Calicut/Kozhikode (Calicut International Airport, Karipur) ~25–35 km. Nearest major railhead: Tirur (~14–16 km). Regular buses and taxis connect Kottakkal with Kozhikode, Malappuram and surrounding towns; confirm local schedules.",
+    "etiquette": [
+      "Contact AVS beforehand if you want guided access to the CMPR, herbarium or lab facilities — research visits usually need prior approval.",
+      "Respect clinical privacy and therapy schedules at the hospitals; do not interrupt patients or treatments for photographs.",
+      "Wear comfortable, modest clothing on campus and in the herbal garden; carry water and use mosquito protection if you walk the garden.",
+      "If you plan to consult or buy medicines, consult an AVS physician first rather than self-medicating; AVS emphasises authenticated, standardised preparations."
+    ]
+  },
+  "coordinates": {
+    "lat": 10.99719,
+    "lng": 76.00895
+  },
+  "images": [],
+  "imageStatus": "needed",
+  "tags": [
+    "ayurveda",
+    "herbal garden",
+    "kottakkal",
+    "malappuram",
+    "healing",
+    "research"
+  ],
+  "sources": [
+    {
+      "label": "Arya Vaidya Sala — About us (official)",
+      "url": "https://www.aryavaidyasala.com/about-us/"
+    },
+    {
+      "label": "AVS — Herbal Estate (official: herbal garden and estate details)",
+      "url": "https://www.aryavaidyasala.com/herbal-estate/"
+    },
+    {
+      "label": "AVS — Centre for Medicinal Plants Research (CMPR) (official)",
+      "url": "https://www.aryavaidyasala.com/cmpr/"
+    },
+    {
+      "label": "AVS — Museum (visitor info on site)",
+      "url": "https://www.aryavaidyasala.com/museum/"
+    },
+    {
+      "label": "Arya Vaidya Sala — Wikipedia (founding, profile, coordinates)",
+      "url": "https://en.wikipedia.org/wiki/Arya_Vaidya_Sala"
+    },
+    {
+      "label": "Press Information Bureau — Ayurswasthya Yojana (lists AVS CoE in cancer research",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2209249"
+    },
+    {
+      "label": "Kerala Tourism / Kottakkal travel notes (how to reach, airport distances)",
+      "url": "https://www.keralatourism.org"
+    }
+  ],
+  "updated": "2026-12-06",
+  "lastVerified": "2026-12-06",
+  "status": "draft"
+}

@@ -47,8 +47,23 @@
   "latest": [
     {
       "date": "2026-10-26",
+      "text": "On October 26, 2026 Onmanorama reported jagged granite stones strewn across the sand at Muzhappilangad Drive-in Beach, posing a severe threat to vehicles and urging cleanup and improved safety infrastructure.",
+      "url": "https://www.onmanorama.com/news/kerala/2026/10/26/muzhappilangad-drive-in-beach-jagged-granite-stones-pose-severe-threat-to-visitors.html"
+    },
+    {
+      "date": "2026-10-26",
       "text": "News reporting highlights jagged granite stones and leftover rubble on a stretch of the beach that pose hazards to vehicles and pedestrians; locals and panchayat members urge authorities to clear the debris and finish cleanup work.",
       "url": "https://www.onmanorama.com/news/kerala/2026/10/26/muzhappilangad-drive-in-beach-jagged-granite-stones-pose-severe-threat-to-visitors.html"
+    },
+    {
+      "date": "2026-08-01",
+      "text": "On August 1, 2026 Onmanorama reported that heavy rains and flooding prompted district authorities to temporarily prohibit vehicle entry to Muzhappilangad Beach until further notice.",
+      "url": "https://www.onmanorama.com/news/kerala/2026/08/01/kannur-wayanad-pass-shut-at-night-as-red-alert-persists-26-evacuated-decade-s-worst-flood-hits-cherupuzha.html"
+    },
+    {
+      "date": "2026-06-25",
+      "text": "On June 25, 2026 Onmanorama published a report highlighting safety concerns at Kannur beaches including Muzhappilangad, noting insufficient lifeguards, inadequate signage, and risky driving on the drive-in stretch.",
+      "url": "https://www.onmanorama.com/travel/kerala/2026/06/25/kannur-beaches-safety-issues.amp.html"
     },
     {
       "date": "2026-05-13",
@@ -122,7 +137,7 @@
       "url": "https://kannur.nic.in/tourist-place/muzhappilangad-beach/"
     }
   ],
-  "updated": "2026-11-09",
+  "updated": "2026-12-06",
   "lastVerified": "2026-11-09",
   "status": "approved",
   "autoPublished": "2026-11-09",

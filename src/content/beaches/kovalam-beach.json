@@ -46,19 +46,32 @@
   ],
   "latest": [
     {
+      "date": "2026-12-12",
+      "text": "A community 'Clean Kovalam' beach-cleaning event is scheduled at Kovalam Beach on December 12, 2026.",
+      "url": "https://live.orunewculture.in/cleankovalam"
+    },
+    {
+      "date": "2026-12-11",
+      "text": "The 31st International Film Festival of Kerala will run open-air beach screenings as part of its Beach Film Festival at Kovalam (beach screenings scheduled December 11–18, 2026).",
+      "url": "https://findintrivandrum.com/blogs/iffk-2026-beach-film-festival-kovalam-shankumugham"
+    },
+    {
+      "date": "2026-11-21",
+      "text": "CULTR SHIFT, a two-day electronic music and cultural festival, was scheduled at The Leela Raviz Kovalam for November 21–22, 2026."
+    },
+    {
+      "date": "2026-11-12",
+      "text": "Kovalam hosted Huddle Global 2026 (a major startup/MICE event) at The Leela Raviz from November 12–14, 2026, bringing thousands of delegates to the area."
+    },
+    {
+      "date": "2026-11-11",
+      "text": "The District Tourism Promotion Council (DTPC) announced plans to invite private players to revive the long-unused Silent Valley Sunbath Park in Kovalam.",
+      "url": "https://www.newindianexpress.com/cities/thiruvananthapuram/2026/Nov/11/dtpc-to-engage-private-players-to-revive-kovalam-sunbath-park"
+    },
+    {
       "date": "2026-10-12",
-      "text": "Local reporting notes more than 200 streetlights along Kovalam’s beach stretches remained non-functional, raising concerns about visitor safety and night‑time infrastructure.",
+      "text": "Reports indicate more than 200 streetlights along Kovalam's main beach stretches remained non-functional, raising safety and maintenance concerns.",
       "url": "https://www.kovalam.com/news/kovalam-beach-streetlights-not-working"
-    },
-    {
-      "date": "2026-08-18",
-      "text": "Times of India reports the state government preparing a fresh 'Integrated Tourism Development Project' for Kovalam to address infrastructure, lighting, cleanliness and tourist assistance.",
-      "url": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/kovalam-revival-gets-a-fresh-blueprint-as-udf-govt-plans-integrated-tourism-project/articleshow/133326974.cms"
-    },
-    {
-      "date": "2026-02-14",
-      "text": "A previously approved Rs 93‑crore Kovalam revival project remained stalled after bids for a temporary refurbishment failed to qualify, causing further delays to planned upgrades.",
-      "url": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/kovalam-beach-makeover-hits-fresh-delay-as-bids-fall-flat/articleshow/128318274.cms"
     }
   ],
   "visitorInfo": {
@@ -126,7 +139,7 @@
       "url": "https://www.kovalam.com/news/kovalam-beach-streetlights-not-working"
     }
   ],
-  "updated": "2026-11-09",
+  "updated": "2026-12-06",
   "lastVerified": "2026-11-09",
   "status": "approved",
   "autoPublished": "2026-11-09",

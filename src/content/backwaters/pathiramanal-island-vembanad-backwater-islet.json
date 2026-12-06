@@ -43,8 +43,18 @@
   "latest": [
     {
       "date": "2026-11-06",
+      "text": "A November 6, 2026 Onmanorama report says Pathiramanal continues to face inadequate basic infrastructure — the island relies on a single jetty and boat operators and the Serang association are urging the government to install floating jetties to improve safety and manage growing tourist numbers.",
+      "url": "https://www.onmanorama.com/news/kerala/2026/11/06/lack-of-basic-infrastructure-plagues-pathiramanal-island.html"
+    },
+    {
+      "date": "2026-11-06",
       "text": "Report (Nov 6, 2026) highlights inadequate basic infrastructure at Pathiramanal and renewed calls from boat operators for floating jetties to improve safety and passenger movement.",
       "url": "https://www.onmanorama.com/news/kerala/2026/11/06/lack-of-basic-infrastructure-plagues-pathiramanal-island.html"
+    },
+    {
+      "date": "2026-06-19",
+      "text": "Kerala’s Revised Budget speech (June 19, 2026) pledges a ‘master plan-based’ comprehensive development of the Pathiramanal Island Eco‑Tourism Centre and proposes a ropeway linking Muhamma Jetty to the island.",
+      "url": "https://www.indiatoday.in/india/story/kerala-tourism-budget-2026-27-rs-325-crore-heritage-eco-medical-travel-ptag-2929859-2026-06-19"
     },
     {
       "date": "2025-12-05",
@@ -131,7 +141,7 @@
       "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/REPORT%20BY%20KERALA%20STATE%20WETLAND%20AUTHORITY%20IN%20MA%20NO.%2058%20of%202024%20IN%20OA%20NO.%20147%20of%202022%20Krishna%20Das%20K%20V%20VS%20State%20of%20Kerala.pdf"
     }
   ],
-  "updated": "2026-11-09",
+  "updated": "2026-12-06",
   "lastVerified": "2026-11-09",
   "status": "approved",
   "autoPublished": "2026-11-09",

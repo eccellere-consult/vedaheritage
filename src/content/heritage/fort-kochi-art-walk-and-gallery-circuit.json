@@ -49,19 +49,34 @@
   ],
   "latest": [
     {
+      "date": "2026-11-21",
+      "text": "A community‑led event, “The Big Aaaaart Walk” by The Art Curry, ran in Fort Kochi on 21–22 November 2026 (tickets listed from ₹50).",
+      "url": "https://kochi2go.in/event/the-big-aaaaart-walk-by-the-art-curry-20261121-ace12b"
+    },
+    {
+      "date": "2026-11-13",
+      "text": "The Kochi Biennale Foundation held a further artist presentation at Pepper House, Fort Kochi (Caroline Garcia presented in mid‑November 2026).",
+      "url": "https://kochi2go.in/venue/pepper-house"
+    },
+    {
+      "date": "2026-11-09",
+      "text": "Veda Heritage updated its Fort Kochi art walk & gallery circuit guide (advising visitors to expect post‑Biennale programming at Pepper House and David Hall and to check local listings).",
+      "url": "https://www.vedaheritage.co.in/discover/heritage/fort-kochi-art-walk-and-gallery-circuit/"
+    },
+    {
+      "date": "2026-11-06",
+      "text": "The Kochi Biennale Foundation ran an artist presentation at Pepper House, Fort Kochi (artist‑in‑residence Ratu Rizkitasari Saraswati presented in early November 2026).",
+      "url": "https://kochi2go.in/venue/pepper-house"
+    },
+    {
       "date": "2026-11",
       "text": "The Kochi Biennale Foundation and Pepper House continue to list artist talks and weekend presentations in Fort Kochi during November 2026, showing the Foundation’s between‑editions public programmes.",
       "url": "https://kochi2go.in/events/art"
     },
     {
-      "date": "2026-05-08",
-      "text": "Kader Attia was announced as curator of the seventh Kochi‑Muziris Biennale (opening in December 2027), beginning public programming and research in Kochi.",
-      "url": "https://www.kochimuzirisbiennale.org/news/7th-kochi-muziris-biennale-curator-announcement--may2026"
-    },
-    {
-      "date": "2026-03-31",
-      "text": "The sixth Kochi‑Muziris Biennale (For The Time Being, curated by Nikhil Chopra) concluded on 31 March 2026, after running across Fort Kochi, Mattancherry and Ernakulam.",
-      "url": "https://www.kochimuzirisbiennale.org/news/kochimuzirisbiennale-newsletter-april"
+      "date": "2026-10-21",
+      "text": "Indus Art Centre presented the group exhibition “Ancient Truths – From Power to Wisdom” at David Hall Gallery & Café, Fort Kochi (October 21–25, 2026).",
+      "url": "https://indusartcentre.com/events/"
     }
   ],
   "visitorInfo": {
@@ -137,7 +152,7 @@
       "url": "https://ernakulam.nic.in/en/tourist-place/fort-kochi/"
     }
   ],
-  "updated": "2026-11-09",
+  "updated": "2026-12-06",
   "lastVerified": "2026-11-09",
   "status": "approved",
   "autoPublished": "2026-11-09",

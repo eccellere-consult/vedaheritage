@@ -1,32 +1,103 @@
-## Discover Kerala content agents — 2026-12-05
+## Discover Kerala content agents — 2026-12-06
 
 Drafts only. Nothing here is published until a human sets `status: "approved"` and merges.
 
-### Events calendar: 38 upcoming event(s)
+### Content fill: 40 page(s) created in 47.85 min
 
-Dates come from pages the agent retrieved. Check each link before merging.
+Attempted 40 · created 40 · already had a page 0 · failed 0 · new topics found 134 · topics still to do 116
 
-**New (10)**
-- **Sabarimala — Mandala Pooja (Mandala season)** · 2026-11-17 to 2026-12-27 · Sree Dharma Sastha Temple, Sabarimala, Pathanamthitta · dates published · https://prd.kerala.gov.in/sites/default/files/inline-files/Kerala%20Calling_November%202026_0.pdf#page=26 https://www.newindianexpress.com/states/kerala/2026/Nov/16/sabarimala-temple-to-open-for-annual-mandala-pilgrimage-season-2
-- **Sabarimala — Makaravilakku / Makara Jyothi phase (season reopening)** · 2026-12-30 to 2027-01-20 · Sree Dharma Sastha Temple, Sabarimala, Pathanamthitta · dates published · https://sabarisastha.org/Calander.pdf#page=1 https://sabarimala.com/makarajyothi.htm
-- **Cochin Carnival (Fort Kochi New Year carnival — Pappanji, rally and year‑end events)** · 2026-12-13 to 2027-01-01 · Fort Kochi / Kochi, Ernakulam · dates published · https://www.incredibleindia.gov.in/en/festivals-and-events/kerala/cochin-carnival https://www.keralatourism.org/ktadmin/img/file_upload/ebfortkochi.pdf#page=41
-- **Kerala Literature Festival (KLF) — Kozhikode Beach sessions** · 2027-01-21 to 2027-01-24 · Kozhikode Beach, Kozhikode · dates published · https://www.timeout.com/india/news/indias-literature-festivals-to-bookmark-from-november-2026-to-january-2027-110626 https://festyaar.com/festival/klf
-- **Attukal Pongala (ten‑day Attukal Bhagavathy Temple festival; Pongala main day)** · 2027-02-14 to 2027-02-23 · Attukal Bhagavathy Temple, Attukal, Thiruvananthapuram · dates published · https://www.keralatourism.org/ktadmin/img/file_upload/lowres/digital-event-calendar-2026-27-4a87455577.pdf#page=96 https://www.onmanorama.com/travel/travel-news/2026/07/07/attukal-pongala-2027-to-be-held-from-february-14-onwards.amp.html
-- **Chettikulangara Bharani (Kumbha Bharani at Chettikulangara Devi Temple)** · 2027-03-13 · Chettikulangara Bhagavathy Temple, Alappuzha (Mavelikkara) · dates published · https://festival-diaries.com/festival/chettikulangara-kumbha-bharani https://www.keralatourism.org/ktadmin/img/file_upload/lowres/digital-event-calendar-2026-27-0c8f278c72.pdf#page=103
-- **Vishu (Malayalam New Year — Vishukkani & Vishu Sadya)** · 2027-04-15 · Statewide (temples and traditional households), Kerala · dates published · https://pyastro.com/festivals/vishu-2027?hl=en https://www.keralatourism.org/festivalcalendar/
-- **Nehru Trophy Boat Race (Punnamada Lake) — expected date rule (second Saturday of August)** · 2027-08-14 · Punnamada Lake, Alappuzha (Alleppey), Alappuzha · usual dates, confirm before travelling · https://www.festivalcodex.com/festival/nehru-trophy/?utm_source=openai
-- **Aranmula Uthrattathi Vallamkali (Aranmula boat race — Uthrattathi observance)** · 2027-09-17 · Pamba River, Aranmula (Aranmula Parthasarathy Temple), Pathanamthitta · usual dates, confirm before travelling · https://indiago.app/en/festivals/onam/kochi/?utm_source=openai https://www.devadarshanam.com/temple/aranmula
-- **Theyyam season (North Malabar ritual‑theatre performances)** · 2026-10-15 to 2027-05-31 · Various shrines and kavus in North Malabar (Kannur & Kasaragod), Kannur / Kasaragod · usual dates, confirm before travelling · https://www.keralatourism.org/artforms/theyyam-ritual/1/?utm_source=openai https://www.keralatourism.org/theyyamcalendar/?source=post_page---------------------------
+- vedic: +19 topic(s) planned (2 pages now, 28 short of 30); nothing real in Idukki, Wayanad
+- healing: +13 topic(s) planned (2 pages now, 28 short of 30); nothing real in Kasaragod
+- plants: +26 topic(s) planned (2 pages now, 28 short of 30)
+- muthassi: +26 topic(s) planned (2 pages now, 28 short of 30)
+- wear: +23 topic(s) planned (2 pages now, 28 short of 30)
+- artisans: +27 topic(s) planned (3 pages now, 27 short of 30)
+- ✅ **Ramapadam Veda Patasala — Cheruthazham (Kannur)** → live
+- ✅ **Vaal Nambi / Ulliyeri Namboothiri family (local archival memory)** → live
+- ✅ **Pisharikavu Temple, Koyilandy — temple ritual and Namboothiri links** → live
+- ✅ **Manikavu (Manikavu/Meenangadi) — Wayanad Shiva/temple with Namboothiri ritual presence** → live
+- ✅ **Muchilottu Bhagavathi Kavu (Cheruvathur) — Kasaragod ritual complex with priestly links** → live
+- ✅ **Trichambaram (Thrichambaram) — Naduvil Madam Samaveda Pathashala / temple Vedic school** → live
+- ✅ **Nileshwar temple group — thantri / priestly lineages in north Malabar (Nileshwar)** → live
+- ✅ **Chavarkot vaidyas (historic Travancore hereditary vaidyam house)** → draft
+- ✅ **Deva Vidya Gurukulam (Kottukal Siddha‑Marma gurukulam)** → draft
+- ✅ **Lakshmikutty (tribal 'poison healer' of Kallar)** → draft
+- ✅ **Mannarasala Sree Nagaraja Temple (serpent shrine, Haripad)** → draft
+- ✅ **Kadammanitta Padayani (ritual‑healing mask theatre)** → draft
+- ✅ **Pulimoottil family (Vannappuram/Idukki practitioners)** → draft
+- ✅ **Government Ayurveda Medical College & Hospital, Tripunithura** → draft
+- ✅ **Erattupetta Ayurveda Vaidyasala (traditional vaidhya clinic)** → draft
+- ✅ **Oushadhi (Pharmaceutical Corporation (IM) Kerala Ltd. — Kuttanellur)** → draft
+- ✅ **Ashtamgam Ayurveda Chikitsalayam (Koottanad centre)** → draft
+- ✅ **Traditional poison‑healers of Wayanad (Plackad family / local viṣavaidya names)** → draft
+- ✅ **KMCT Ayurveda Medical College (Manassery)** → draft
+- ✅ **Parassinikkadavu Sree Muthappan Temple (daily Muthappan theyyam)** → draft
+- ✅ **Arya Vaidya Sala, Kottakkal (Herbal garden & hospital)** → draft
+- ✅ **Tharananallur thantri line (Padmanabhaswamy Temple, Thiruvananthapuram)** → live
+- ✅ **Thirumullavaram Sree Maha Vishnu Temple (Thirumullavaram Vavu Bali site)** → live
+- ✅ **Nileshwar / Kasaragod Theyyam circuit (Nileshwar kavu temples)** → draft
+- ✅ **Oachira Parabrahma Temple (Ochira Kalakettu)** → live
+- ✅ **Veda Bhavan (Fort) — Veda Patasala, East Fort** → live
+- ✅ **Aranmula Parthasarathy Temple (Aranmula Valla Sadya / Thiruvabharanam stop)** → live
+- ✅ **Sabarimala Sree Dharma Sastha Temple (Petta Thullal & Thiruvabharanam)** → live
+- ✅ **Mannarasala Sree Nagaraja Temple (Haripad)** → live
+- ✅ **Evoor Sree Krishna Temple (Mura Japam recitals)** → live
+- ✅ **Kadavallur Anyonyam (Rigveda contest at Sree Rama Temple)** → live
+- ✅ **Chottanikkara Bhagavathy Temple (Chottanikkara)** → live
+- ✅ **Vaikom Sree Mahadeva Temple (Vaikom)** → live
+- ✅ **Ettumanoor Mahadeva Temple (Ettumanoor)** → live
+- ✅ **Thrikkakara Vamanamoorthy Temple (Thrikkakara, Kochi)** → live
+- ✅ **Kalpathy Agraharam — Sri Viswanatha Swamy Temple (Kalpathy Ratholsavam)** → live
+- ✅ **Thirunavaya Navamukunda Temple & Vedapathashala (Thirunavaya)** → live
+- ✅ **Tali Brahmana Samooham — Sri Vidya Bharathi Veda Patasala (Tali, Kozhikode)** → live
+- ✅ **Kottiyoor Vysakha Mahotsavam (Kottiyoor Temple rites)** → live
+- ✅ **Rajarajeshwara Temple (Taliparamba) — priestly/Vedic lineages** → live
 
-**Dates changed (1)**
-- Karkidaka Chikitsa (Ayurveda monsoon treatment season): 2027-07-17 to 2027-08-16 → 2027-07-17 to 2027-08-16
 
-**Removed because they are over (5)**
-- Guruvayur Ekadasi (Sri Krishna Temple) (2026-11-21)
-- Guruvayur Ekadasi (Vrischikam Ekadasi) (2026-11-21)
-- President's Trophy Boat Race (Ashtamudi Lake) (2026-11-21)
-- President’s Trophy Boat Race (Ashtamudi) (2026-11-21)
-- President's Trophy Boat Race (Champions Boat League final) (2026-11-21)
+_Run: 47.8 min · ~$0.00 model spend (estimate; excludes web-search tool fees) · scout openai/gpt-5-mini · enricher openai/gpt-5-mini · verifier xai/grok-4-fast_
+## Discover Kerala content agents — 2026-12-06
+
+Drafts only. Nothing here is published until a human sets `status: "approved"` and merges.
+
+### Recency refresh: 40 page(s) checked, 37 with news
+
+- 🆕 **Vellayani Lake (Vellayani Kayal)**: 3 new item(s)
+- 🆕 **Periyar Tiger Reserve (Thekkady)**: 3 new item(s)
+- 🆕 **Thenmala Ecotourism**: 3 new item(s)
+- 🆕 **Cherai Beach**: 3 new item(s)
+- 🆕 **Kovalam Beach**: 6 new item(s)
+- 🆕 **Muzhappilangad Drive-in Beach**: 3 new item(s)
+- 🆕 **Marari Beach**: 5 new item(s)
+- 🆕 **Neeleshwar (Neeleswaram) beach & Krishna temple circuit**: 6 new item(s)
+- 🆕 **Chaliyar river–estuary cruises (Beypore / Chaliyam)**: 1 new item(s)
+- 🆕 **Kumarakom**: 5 new item(s)
+- 🆕 **Pathiramanal Island**: 2 new item(s)
+- 🆕 **Munroe Island (Munrothuruthu)**: 3 new item(s)
+- 🆕 **Champions Boat League & Vallam Kali**: 3 new item(s)
+- 🆕 **Vembanad-Kol Wetland**: 5 new item(s)
+- 🆕 **Attappady tribal cultural trails**: 6 new item(s)
+- 🆕 **Cheraman Juma Masjid**: 3 new item(s)
+- 🆕 **Cochin Carnival (Fort Kochi)**: 4 new item(s)
+- 🆕 **Chendamangalam Synagogue & Handloom Village**: 4 new item(s)
+- 🆕 **Dhow / Uru Museum (Beypore Dhow Museum)**: 3 new item(s)
+- 🆕 **Kerala coir craft**: 4 new item(s)
+- 🆕 **Fort Kochi art walk & gallery circuit**: 6 new item(s)
+- 🆕 **Konni Elephant Training Centre**: 3 new item(s)
+- 🆕 **Kerala Mural Painting**: 6 new item(s)
+- 🆕 **Teak Museum, Nilambur**: 1 new item(s)
+- 🆕 **Paliam Palace (Paliam Kovilakam)**: 3 new item(s)
+- 🆕 **Pattanam (Muziris) archaeological site**: 4 new item(s)
+- 🆕 **Paradesi Synagogue, Mattancherry**: 3 new item(s)
+- 🆕 **Poonjar Palace**: 3 new item(s)
+- 🆕 **Thalassery circus legacy**: 4 new item(s)
+- 🆕 **Thunchan Parambu (Thunchath Ezhuthachan Memorial)**: 2 new item(s)
+- 🆕 **Thalassery Fort (Tellicherry Fort)**: 1 new item(s)
+- 🆕 **Wayanad Heritage Museum (Ambalavayal)**: 1 new item(s)
+- 🆕 **Vizhinjam coastal heritage (Rock‑cut Cave & Fisheries)**: 6 new item(s)
+- 🆕 **Ayurveda retreats on Varkala Cliff**: 3 new item(s)
+- 🆕 **Kottakkal Arya Vaidya Sala**: 4 new item(s)
+- 🆕 **Panchakarma**: 4 new item(s)
+- 🆕 **Vedic Chanting Traditions of Kerala**: 3 new item(s)
 
 
-_Run: 4.6 min · ~$0.00 model spend (estimate; excludes web-search tool fees) · scout openai/gpt-5-mini · enricher openai/gpt-5-mini · verifier xai/grok-4-fast_
+_Run: 11.5 min · ~$0.00 model spend (estimate; excludes web-search tool fees) · scout openai/gpt-5-mini · enricher openai/gpt-5-mini · verifier xai/grok-4-fast_

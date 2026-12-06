@@ -44,18 +44,33 @@
   ],
   "latest": [
     {
+      "date": "2026-12-05",
+      "text": "Authorities reported that construction of the Thollayiram–Parippu road (2.719 km) under the PMGSY scheme is underway and expected to be completed within two months, with work on an old bridge's height being reduced.",
+      "url": "https://www.manoramaonline.com/district-news/kottayam/2026/12/05/kumarakom-thollayiram-parippu-road-construction.html.html"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Local reports say Kumarakom experienced weeks-long disruptions to the public drinking-water supply, affecting both residents and tourists in several wards.",
+      "url": "https://www.manoramaonline.com/district-news/kottayam/2026/12/01/kumarakom-water-scarcity.html"
+    },
+    {
+      "date": "2026-11-20",
+      "text": "The Kumarakom Bird Sanctuary now provides online booking for sanctuary entry and lists visiting hours as 6:00 AM–6:00 PM with last ticket sale at 5:00 PM, showing entry fees (Indian adult ₹50; foreign national ₹100).",
+      "url": "https://ticket.kumarakombirdsanctuary.com/book"
+    },
+    {
       "date": "2026-10-15",
       "text": "A new evening/sunset cruise service on Vembanad Lake (Sea Kuttanad) begins, adding a low-cost sunset option for backwater sightseeing."
     },
     {
-      "date": "2026-07-04",
-      "text": "Kerala’s Water Transport Department launches a new solar-powered boat for backwater tourism in the Kottayam/Kumarakom area to promote cleaner lake cruising.",
-      "url": "https://www.onmanorama.com/news/kerala/2026/07/04/kumarakom-solar-boat-launch-kerala-water-transport-tourism.html"
+      "date": "2026-08-28",
+      "text": "Kerala Tourism's Digital Event Calendar lists the Kumarakom Boat Race at Kottathod, Kottayam on 28 August 2026.",
+      "url": "https://www.keralatourism.org/ktadmin/img/file_upload/lowres/digital-event-calendar-2026-27-4a87455577.pdf#page=44"
     },
     {
-      "date": "2026-05-15",
-      "text": "ITC Hotels signs definitive agreement to acquire The Zuri Kumarakom resort, marking a major luxury-sector investment in Kumarakom.",
-      "url": "https://www.itchotels.com/in/en/corporate/media-room/media-releases---reports/2026/ITC-Hotels-set-to-acquire-a-Luxury-Resort-along-the-Iconic-backwaters-of-Kumarakom-Kerala"
+      "date": "2026-08-21",
+      "text": "Union Minister Suresh Gopi visited the Kumarakom Bird Sanctuary to review Swadesh Darshan 2.0 renovation and tourism development works, and was briefed on a ₹13.5 crore improvement project.",
+      "url": "https://kumarakom.com/news/suresh-gopi-visits-kumarakom-bird-sanctuary"
     }
   ],
   "visitorInfo": {
@@ -130,7 +145,7 @@
       "url": "https://tourism.gov.in/sites/default/files/2023-01/pdmcrfp.pdf"
     }
   ],
-  "updated": "2026-11-09",
+  "updated": "2026-12-06",
   "lastVerified": "2026-11-09",
   "status": "approved",
   "autoPublished": "2026-11-09",

@@ -43,6 +43,26 @@
   ],
   "latest": [
     {
+      "date": "2027-01-01",
+      "text": "The Carnival rally (costumed parade, traditionally from Veli Ground to Parade Ground) is scheduled for 1 January 2027.",
+      "url": "https://outandabouthq.com/events/koc-fort-kochi-cochin-carnival-2026"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "The giant Pappanji effigy is scheduled to be burned at the stroke of midnight on 31 December 2026 (Parade Ground, Fort Kochi).",
+      "url": "https://kochi2go.in/blog/cochin-carnival-2026-fort-kochi-guide"
+    },
+    {
+      "date": "2026-12-20",
+      "text": "The Carnival flag‑hoisting (hoisting of the carnival flags) is scheduled at Vasco da Gama Square on 20 December 2026.",
+      "url": "https://indiairl.com/calendar/india-event-calendar/"
+    },
+    {
+      "date": "2026-12-13",
+      "text": "Organisers list a 'Ceremony of Peace and Solidarity' to open the Cochin Carnival in Fort Kochi on 13 December 2026 (Vasco da Gama / Parade Ground).",
+      "url": "https://indiairl.com/calendar/india-event-calendar/"
+    },
+    {
       "date": "2026-10-12",
       "text": "A Fort Kochi festival guide (updated 12 Oct 2026) lists the Pappanji burning at midnight on 31 December 2026 and the New Year rally on 1 January 2027; detailed programmes are published closer to December.",
       "url": "https://kochi2go.in/blog/cochin-carnival-2026-fort-kochi-guide"
@@ -98,7 +118,7 @@
       "url": "https://utsav.gov.in/public/view-event/cochin-carnival"
     }
   ],
-  "updated": "2026-11-09",
+  "updated": "2026-12-06",
   "lastVerified": "2026-11-09",
   "status": "approved",
   "autoPublished": "2026-11-09",
