@@ -68,8 +68,16 @@
     "lat": 9.3,
     "lng": 76.766667
   },
-  "images": [],
-  "imageStatus": "needed",
+  "images": [
+    {
+      "src": "/images/discover/kadammanitta-padayani-ritual-healing-mask-theatre-1.jpg",
+      "alt": "Kadammanitta temple is famous for Padayani, a traditional art form of south Kerala.",
+      "credit": "Ramjchandran",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kadammanitta_kshethram.jpg"
+    }
+  ],
   "tags": [
     "padayani",
     "ritual",

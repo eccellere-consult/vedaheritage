@@ -68,8 +68,24 @@
     "lat": 11.8728583,
     "lng": 75.8608833
   },
-  "images": [],
-  "imageStatus": "needed",
+  "images": [
+    {
+      "src": "/images/discover/kottiyoor-vysakha-mahotsavam-kottiyoor-temple-rites-1.jpg",
+      "alt": "The Kottiyoor Vysakha Mahotsavam is a 27-day annual pilgrimage in Kannur, Kerala, celebrating the Daksha Yaga legend.",
+      "credit": "Manikandan A V",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kottiyoor_Vysakha_Mahotsavam.jpg"
+    },
+    {
+      "src": "/images/discover/kottiyoor-vysakha-mahotsavam-kottiyoor-temple-rites-2.jpg",
+      "alt": "The Kottiyoor Vysakha Mahotsavam is a 27-day annual pilgrimage in Kannur, Kerala, celebrating the Daksha Yaga legend.",
+      "credit": "Manikandan A V",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kottiyoor_Vysakha_Mahotsavam.jpg"
+    }
+  ],
   "tags": [
     "vedic",
     "pilgrimage",

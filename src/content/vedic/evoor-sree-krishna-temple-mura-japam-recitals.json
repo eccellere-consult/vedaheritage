@@ -70,8 +70,24 @@
       "Confirm festival dates and procession routes before you travel; local schedules can change (ask the temple or Cheppad panchayat)."
     ]
   },
-  "images": [],
-  "imageStatus": "needed",
+  "images": [
+    {
+      "src": "/images/discover/evoor-sree-krishna-temple-mura-japam-recitals-1.jpg",
+      "alt": "Colorful Radha Krishna shrine featuring elephant figurines and intricate details, symbolizing spiritual art.",
+      "credit": "Michael Takahashi via Pexels",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceUrl": "https://www.pexels.com/photo/vibrant-radha-krishna-shrine-with-elephants-37026449/"
+    },
+    {
+      "src": "/images/discover/evoor-sree-krishna-temple-mura-japam-recitals-2.jpg",
+      "alt": "A vibrant blue statue of Krishna playing a flute, surrounded by lush greenery in a serene outdoor setting.",
+      "credit": "Sound Designer S.K Pramanik via Pexels",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceUrl": "https://www.pexels.com/photo/colorful-krishna-statue-amidst-lush-nature-37972637/"
+    }
+  ],
   "tags": [
     "vedic",
     "temple",
