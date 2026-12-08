@@ -86,7 +86,17 @@ async function pool(items, n, worker, halt) {
   await Promise.all(Array.from({ length: Math.min(n, items.length) }, async () => { while (i < items.length && !halt()) await worker(items[i++]) }))
 }
 
-export async function fill(llm, { minutes = 150, max = 40, concurrency = 4, topicIds = null, now = () => Date.now(), discoverBelow = 15 } = {}) {
+/** Run `step` with each planner in turn (Groq first when set, then the page writer) until one works. */
+export async function withFallback(planners, step, note) {
+  for (let i = 0; i < planners.length; i++) {
+    try { return await step(planners[i]) } catch (e) {
+      if (e instanceof Stopped || e instanceof BudgetExceeded || i === planners.length - 1) throw e
+      note(`- ↩️ topic discovery on ${planners[i].provider} failed (${String(e.message).slice(0, 100)}); trying ${planners[i + 1].provider}`)
+    }
+  }
+}
+
+export async function fill(llm, { minutes = 150, max = 40, concurrency = 4, topicIds = null, now = () => Date.now(), discoverBelow = 15, discoverLlm = null } = {}) {
   const deadline = now() + minutes * 60_000, settings = readSettings()
   const reg = readJson(TOPICS, { version: 1, topics: [] })
   const stats = { attempted: 0, created: 0, exists: 0, failed: 0, discovered: 0, stopped: null, timeUp: false, leftover: 0, lines: [], needsFactCheck: 0 }
@@ -95,16 +105,22 @@ export async function fill(llm, { minutes = 150, max = 40, concurrency = 4, topi
   // Autonomous topic planning. Coverage first: aim for the per-category and per-district targets (agents/coverage.mjs). When the
   // queue still runs low (or coverage is switched off), fall back to asking what Kerala readers want right now.
   const todoCount = () => reg.topics.filter(t => t.status === 'todo').length
+  const planners = discoverLlm ? [discoverLlm, llm] : [llm]
   if (!topicIds && todoCount() < Math.max(discoverBelow, max)) {
     if ((settings.coverage || {}).enabled !== false) {
       try {
-        const c = await planCoverage(llm, { maxCategories: 6, assert: () => assertRunning('sprint') })
+        const c = await withFallback(planners, async p => {
+          const r = await planCoverage(p, { maxCategories: 6, assert: () => assertRunning('sprint') })
+          // planCoverage records per-category failures instead of throwing; if nothing at all worked, try the next planner.
+          if (p !== planners.at(-1) && !r.added && r.lines.some(l => /planning failed/.test(l))) throw new Error(r.lines.find(l => /planning failed/.test(l)).replace(/^- ⚠️ /, ''))
+          return r
+        }, l => stats.lines.push(l))
         stats.discovered += c.added; stats.lines.push(...c.lines); reg.topics = readJson(TOPICS, { topics: [] }).topics
       } catch (e) { if (e instanceof Stopped) stats.stopped = e.message; else stats.lines.push(`- ⚠️ coverage planning failed: ${e.message.slice(0, 120)}`) }
     }
     if (!stats.stopped && todoCount() < discoverBelow) {
       try {
-        const { data } = await askJson(llm, prompt('discover'), `Today is ${today()}. Allowed categories: ${CATEGORIES.join(', ')}.\nGive 40 topics.\nAlready covered or queued (skip): ${[...have].slice(0, 400).join(', ')}`, { label: 'discover', name: 'discover' }, 8 * 60_000, 8)
+        const { data } = await withFallback(planners, p => askJson(p, prompt('discover'), `Today is ${today()}. Allowed categories: ${CATEGORIES.join(', ')}.\nGive 40 topics.\nAlready covered or queued (skip): ${[...have].slice(0, 400).join(', ')}`, { label: 'discover', name: 'discover' }, 8 * 60_000, 8), l => stats.lines.push(l))
         const known = new Set([...have, ...reg.topics.map(t => normName(t.name))])
         for (const t of Array.isArray(data.topics) ? data.topics : []) {
           const name = str(t?.name, 120), category = CATEGORIES.includes(t?.category) ? t.category : null
