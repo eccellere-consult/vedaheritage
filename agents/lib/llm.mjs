@@ -20,7 +20,7 @@ const ROLES = ['scout', 'enricher', 'verifier']
 
 // Provider auto-detection: the first provider in agents/models.json "preference" (cheapest first)
 // whose API key is set. Adding just one key is therefore enough.
-const KEY_ENV = { xai: 'XAI_API_KEY', openai: 'OPENAI_API_KEY', anthropic: 'ANTHROPIC_API_KEY' }
+const KEY_ENV = { xai: 'XAI_API_KEY', openai: 'OPENAI_API_KEY', anthropic: 'ANTHROPIC_API_KEY', groq: 'GROQ_API_KEY' }
 const DEFAULTS = JSON.parse(fs.readFileSync(new URL('../models.json', import.meta.url), 'utf8'))
 
 export const PROVIDERS = ['xai', 'openai', 'anthropic']
@@ -67,11 +67,27 @@ export function llmForRole(role, { mock = false, budget = newBudget() } = {}) {
   return createLLM({ mock, provider, model, budget })
 }
 
+// Topic discovery (the fill route's "what should we write next?" step) can run on Groq: cheap and fast, but its web
+// search returns no source links, so Groq never writes pages. Choice: DISCOVER_PROVIDER env > agents/settings.json
+// "discoverProvider" > auto. "auto" = Groq when GROQ_API_KEY is set; "same" = use the page writer. Returns null when the
+// writer should do discovery (no key, "same", or mock), and the caller then uses the writer.
+export function llmForDiscovery({ mock = false, budget = newBudget() } = {}) {
+  if (mock) return null
+  const choice = norm(process.env.DISCOVER_PROVIDER) || norm(readSettings().discoverProvider)
+  if (choice === 'same') return null
+  if (choice && choice !== 'groq') throw new Error(`Unknown discovery provider "${choice}" (use groq, same or auto)`)
+  if (!process.env.GROQ_API_KEY) {
+    if (choice === 'groq') console.warn('Discovery is set to Groq but GROQ_API_KEY is not set; the page writer does discovery instead.')
+    return null
+  }
+  return createLLM({ provider: 'groq', model: process.env.DISCOVER_MODEL || DEFAULTS.models.groq, budget })
+}
+
 export function createLLM({ mock = false, provider = 'anthropic', model, budget = newBudget() } = {}) {
   const state = { usd: 0, inputTokens: 0, outputTokens: 0, calls: 0 }
   const consulted = new Set()
   if (mock) return createMock(state, consulted)
-  if (!['anthropic', 'openai', 'xai'].includes(provider)) throw new Error(`Unknown provider "${provider}" (use anthropic, openai or xai)`)
+  if (!['anthropic', 'openai', 'xai', 'groq'].includes(provider)) throw new Error(`Unknown provider "${provider}" (use anthropic, openai or xai)`)
   if (provider === 'anthropic' && model && !/^claude/.test(model)) throw new Error(`Model "${model}" is not a Claude model but provider is anthropic. Set ${'<ROLE>'}_PROVIDER.`)
   if (provider !== 'anthropic' && /^claude/.test(model || '')) throw new Error(`Model "${model}" is a Claude model but provider is ${provider}.`)
   if (provider !== 'anthropic') return createOpenAICompat({ provider, model, budget, state })
