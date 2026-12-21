@@ -128,7 +128,24 @@
       "Compare prices at emporiums before buying at workshops."
     ]
   },
-  "images": [],
+  "images": [
+    {
+      "src": "/images/discover/uruli-bell-metal-1.jpg",
+      "alt": "kettle, teapot, stovetop, gas, flame, fire, burner, heat, boiling, metal, aluminum, spout, lid, cookware, kitchen, rustic, old, hot, tea, closeup",
+      "credit": "12019 via Pixabay",
+      "license": "Pixabay Content License",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "sourceUrl": "https://pixabay.com/photos/teapots-pots-stove-flame-burning-1858601/"
+    },
+    {
+      "src": "/images/discover/uruli-bell-metal-2.jpg",
+      "alt": "kettle, teapot, stovetop, gas-stove, flame, fire, burner, boiling, hot, heat, metal, aluminum, kitchen, cookware, rustic, vintage, steam, spout, lid, closeup",
+      "credit": "Pexels via Pixabay",
+      "license": "Pixabay Content License",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "sourceUrl": "https://pixabay.com/photos/kettles-boil-burn-tea-pots-cook-2178442/"
+    }
+  ],
   "tags": [
     "heritage",
     "Kerala",
@@ -149,7 +166,6 @@
   ],
   "status": "approved",
   "lastVerified": "2026-10-28",
-  "imageStatus": "needed",
   "autoPublished": "2026-11-09",
   "reviewed": false,
   "latest": [
