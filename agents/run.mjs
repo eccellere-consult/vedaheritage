@@ -5,7 +5,7 @@
 //   --budget USD      hard spend cap for this run (default $10, env AGENT_MAX_USD)
 import fs from 'fs'
 import { spawnSync } from 'child_process'
-import { llmForRole, newBudget, BudgetExceeded, ModelRefused } from './lib/llm.mjs'
+import { llmForRole, llmForDiscovery, newBudget, BudgetExceeded, ModelRefused } from './lib/llm.mjs'
 import { QUEUE, entryFile, evidenceFile, existingEntries, readJson, today, writeJson } from './lib/util.mjs'
 import { scout } from './scout.mjs'
 import { enrich } from './enricher.mjs'
@@ -110,6 +110,7 @@ async function main() {
   const scoutLLM = llmForRole('scout', { mock, budget })
   const llm = llmForRole('enricher', { mock, budget })
   const vllm = llmForRole('verifier', { mock, budget })
+  const dllm = cmd === 'sprint' || cmd === 'fill' ? llmForDiscovery({ mock, budget }) : null
   const t0 = Date.now()
   add(`## Discover Kerala content agents — ${today()}`, '', `Drafts only. Nothing here is published until a human sets \`status: "approved"\` and merges.`, '')
   try {
@@ -123,7 +124,7 @@ async function main() {
     }
     if (cmd === 'verify') await runVerify(vllm)
     if (cmd === 'sprint' || cmd === 'fill') {
-      const r = await fill(llm, { minutes: Number(opt('minutes', 150)), max: Number(opt('max', 40)), concurrency: Number(opt('concurrency', process.env.FILL_CONCURRENCY || 4)), topicIds: opt('topics', '') ? opt('topics', '').split(',') : null })
+      const r = await fill(llm, { minutes: Number(opt('minutes', 150)), max: Number(opt('max', 40)), concurrency: Number(opt('concurrency', process.env.FILL_CONCURRENCY || 4)), topicIds: opt('topics', '') ? opt('topics', '').split(',') : null, discoverLlm: dllm })
       if (!mock) {
         const prev = readJson('agents/registers/fill-state.json', {})
         const usd = Math.round(budget.usd * 1000) / 1000
@@ -161,7 +162,7 @@ async function main() {
     if (err instanceof BudgetExceeded) add('', `⛔ Stopped early: ${err.message}`)
     else { console.error(err); add('', `⛔ Run failed: ${err.message}`); process.exitCode = 1 }
   }
-  add('', `_Run: ${((Date.now() - t0) / 60000).toFixed(1)} min · ~$${budget.usd.toFixed(2)} model spend (estimate; excludes web-search tool fees${[scoutLLM, llm, vllm].some(l => l.state?.estimated) ? '; the provider did not report token usage, so this is a rough text-size estimate' : ''}) · scout ${scoutLLM.provider}/${scoutLLM.model} · enricher ${llm.provider}/${llm.model} · verifier ${vllm.provider}/${vllm.model}_`)
+  add('', `_Run: ${((Date.now() - t0) / 60000).toFixed(1)} min · ~$${budget.usd.toFixed(2)} model spend (estimate; excludes web-search tool fees${[scoutLLM, llm, vllm, dllm].some(l => l?.state?.estimated) ? '; the provider did not report token usage, so this is a rough text-size estimate' : ''}) · scout ${scoutLLM.provider}/${scoutLLM.model} · enricher ${llm.provider}/${llm.model} · verifier ${vllm.provider}/${vllm.model}${dllm ? ` · topic discovery ${dllm.provider}/${dllm.model}` : ''}_`)
   fs.mkdirSync('agents/reports', { recursive: true })
   fs.writeFileSync('agents/reports/latest.md', report.join('\n') + '\n')
   console.log('\n' + report.join('\n'))

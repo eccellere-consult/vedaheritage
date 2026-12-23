@@ -66,6 +66,17 @@ OpenAI and xAI run through the OpenAI SDK and the Responses API with the provide
 
 **Not yet verified live:** the OpenAI and xAI adapters are tested against a fake local Responses API only (request shapes, citation harvesting, budget cap, routing). xAI's web search and structured-output support, and how well either provider's search opens specific pages for claim checking, need a first live run. Start with `verify` on one slug and read the report.
 
+## Groq for topic discovery (optional)
+The weekly fill run has two steps: **topic discovery** (deciding which pages are missing, for example "temples in Wayanad") and **page writing** (one grounded, sourced page per topic). Groq can do the first step: it is cheap and fast.
+
+- **Discovery only, on purpose.** Groq's web search (`browser_search`, on its `gpt-oss` models) returns no source links, and every page must cite retrieved sources. So Groq only proposes topic names; the page writer (your `provider` setting) still researches, writes and sources every page. Groq can never be chosen as the page writer.
+- **Switching it on:** add a GitHub secret `GROQ_API_KEY`. That is all; the next fill run uses Groq for discovery, and the run report ends with `topic discovery groq/<model>`.
+- **Switching it off:** delete the secret, or set `"discoverProvider": "same"` in `agents/settings.json` (or the repository variable `DISCOVER_PROVIDER` to `same`).
+- **Model:** `openai/gpt-oss-120b` by default (`agents/models.json` "groq"); override with the variable `DISCOVER_MODEL`.
+- **If Groq fails** (outage, renamed model, rate limit), the page writer finds the topics instead and the run report says so. The spend cap is shared and never retried.
+- **Cost:** set `GROQ_PRICE_IN_PER_M` / `GROQ_PRICE_OUT_PER_M` (USD per million tokens, from groq.com/pricing) so the spend estimate is accurate; without them the deliberately high fallback price is used, which overstates Groq's cost.
+- **Not yet verified live:** tested against a fake local server only (request shape, key, endpoint, fallback). The first real run is the test: read the report's discovery lines.
+
 ## Food and muthassi stories
 The `food` category adds two optional blocks to an entry: `recipe` (ingredients, method and tips, written in the agent's own words) and `eat` (where to eat it: tips on what to look for and ask for, plus named places only when a retrieved page confirms they exist). The `muthassi` category carries the retold tale in `folklore.story` and says that versions differ. The validator enforces the shape; the agent gates and prompts enforce the sourcing.
 
